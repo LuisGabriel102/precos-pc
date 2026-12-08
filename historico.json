@@ -1,7 +1,7 @@
 [
  {
   "data": "2026-12-08",
-  "dolar": 5.7755,
+  "dolar": 5.7686,
   "precos": {
    "memoria": {
     "cp": {
@@ -43,21 +43,59 @@
    },
    "ssd": {
     "cp": {
-     "nome": "SSD M.2 Kingston NV3 1TB",
-     "usd": 135.0,
-     "brl": 776.25,
-     "link": "https://www.comprasparaguai.com.br/ssd-m2-kingston-nv3-1tb_55280/",
-     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/ssd_m2_kingston_nv3_1tb_178085_200x200.jpg",
-     "ofertas": 2
+     "nome": "SSD M.2 Kingston NV3 2TB",
+     "usd": 265.5,
+     "brl": 1526.62,
+     "link": "https://www.comprasparaguai.com.br/ssd-m2-kingston-nv3-2tb_55281/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/ssd_m2_kingston_nv3_2tb_178086_200x200.jpg",
+     "ofertas": 1
     },
     "kabum": {
-     "nome": "SSD Kingston NV3, 1TB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 6000 MB/s, Gravação: 4000 MB/s, Azul - SNV3S/1000G",
-     "brl": 1149.99,
-     "cartao": 1352.93,
-     "link": "https://www.kabum.com.br/produto/621162/ssd-kingston-nv3-1-tb-m-2-2280-pcie-4-0-x4-nvme-leitura-6000-mb-s-gravacao-4000-mb-s-azul-snv3s-1000g",
-     "img": "https://images.kabum.com.br/produtos/fotos/621162/ssd-pcie-kingston-nv3-1-tb-m-2-2280-nvme-leitura-6000-mb-s-e-gravacao-4000-mb-s-snv3s-1000g_1726082185_m.jpg",
-     "vendedor": "KaBuM!",
-     "ofertas": 7
+     "nome": "SSD 2TB Kingston M.2 Nvme PCie 4, Leitura 6000MB/s - Gravação 5000MB/s, Nv3 - Snv3s/2000g",
+     "brl": 2455.31,
+     "cartao": 2455.31,
+     "link": "https://www.kabum.com.br/produto/632569/ssd-2tb-kingston-m-2-nvme-pcie-4-leitura-6000mb-s-gravacao-5000mb-s-nv3-snv3s-2000g",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/632569/medium/SSD-2TB-Kingston-M-2-Nvme-PCie-4-Leitura-6000MB-s-Grava-o-5000MB-s-Nv3-Snv3s-2000g_1795453725.jpg",
+     "vendedor": "Cavuca",
+     "ofertas": 5
+    }
+   },
+   "microsd": {
+    "cp": {
+     "nome": "Cartão de Memória Sandisk Ultra Micro SDXC 1TB Classe 10 A1 150MB/s",
+     "usd": 213.0,
+     "brl": 1224.75,
+     "link": "https://www.comprasparaguai.com.br/cartao-de-memoria-sandisk-ultra-micro-sdxc-1tb-classe-10-a1-150mbs_54999/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/cartao_de_memoria_sandisk_ultra_micro_sdxc_1tb_classe_10_a1_150mbs_177590_200x200.jpg",
+     "ofertas": 6
+    },
+    "kabum": {
+     "nome": "Cartão Micro Sd Sandisk, 1tb Microsd Extreme Pro 200mbs E Adptador",
+     "brl": 1889.1,
+     "cartao": 2099,
+     "link": "https://www.kabum.com.br/produto/514187/cartao-micro-sd-sandisk-1tb-microsd-extreme-pro-200mbs-e-adptador",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/514187/medium/Cart-o-Micro-Sd-Sandisk-1tb-Microsd-Extreme-Pro-200mbs-E-Adptador_1793036322.jpg",
+     "vendedor": "FOTO CENTRO",
+     "ofertas": 10
+    }
+   },
+   "ssdnote": {
+    "cp": {
+     "nome": "SSD M.2 Lexar NM610 Pro 1TB",
+     "usd": 114.0,
+     "brl": 655.5,
+     "link": "https://www.comprasparaguai.com.br/ssd-m2-lexar-nm610-pro-1tb_59528/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/ssd_m2_lexar_nm610_pro_1tb_185912_8b75bf1f-51b6-438d-b8e9-7b472b2f2eee.webp",
+     "ofertas": 19
+    },
+    "kabum": {
+     "nome": "SSD Winmemory, 1TB, M.2 Nvme, Leitura 2460mb/s E Gravação 2150mb/s, Swg001t-n14i",
+     "brl": 1050.06,
+     "cartao": 1050.06,
+     "link": "https://www.kabum.com.br/produto/1087967/ssd-winmemory-1tb-m-2-nvme-leitura-2460mb-s-e-gravacao-2150mb-s-swg001t-n14i",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1087967/medium/SSD-Winmemory-1TB-M-2-Nvme-Leitura-2460mb-s-E-Grava-o-2150mb-s-Swg001t-n14i_1793885024.jpg",
+     "vendedor": "Rei Batuta Info",
+     "ofertas": 56
     }
    },
    "placamae": {
@@ -118,7 +156,7 @@
      "link": "https://www.kabum.com.br/produto/755114/placa-de-video-gigabyte-rtx-5070-ti-eagle-ice-sff-16gb-gddr7-256-bits-gv-n507teagleoc-ice-16gd",
      "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/755114/medium/Placa-De-V-deo-Gigabyte-RTX-5070-Ti-Eagle-Ice-Sff-16gb-Gddr7-256-Bits-Gv-n507teagleoc-Ice-16gd_1796137712.jpg",
      "vendedor": "FLER EQUIPAMENTOS E INTERMEDICAO DE NEGOCIOS LTDA",
-     "ofertas": 15
+     "ofertas": 16
     },
     "cp": {
      "nome": "Placa de Vídeo Gigabyte GeForce RTX5070TI Eagle OC SFF 16GB GDDR7 PCI-Express",
