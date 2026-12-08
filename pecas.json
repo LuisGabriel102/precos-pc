@@ -1,0 +1,51 @@
+[
+  {"id": "memoria", "nome": "Memória DDR5 32 GB (1 pente)", "emoji": "🧠", "fase": "Paraguai · mai/27",
+   "plano": 429, "moeda_plano": "USD", "qtd": 2,
+   "fontes": [
+     {"loja": "cp", "busca": "memoria ddr5 32gb", "deve": ["ddr5", "32gb"], "nao": ["notebook", "sodimm", "so-dimm", "kit", "2x16", "2x32", "64gb", "16gb"]},
+     {"loja": "kabum", "busca": "memoria ddr5 32gb", "deve": ["ddr5", "32gb"], "nao": ["notebook", "sodimm", "so-dimm", "kit", "2x16", "2x32", "64gb", "16gb"]},
+     {"loja": "ml", "busca": "memoria ddr5 32gb desktop", "deve": ["ddr5", "32"], "nao": ["notebook", "sodimm", "so-dimm", "kit", "2x16", "2x32", "64gb", "16gb"]}
+   ]},
+  {"id": "processador", "nome": "AMD Ryzen 5 7600", "emoji": "⚙️", "fase": "Paraguai · mai/27",
+   "plano": 197, "moeda_plano": "USD", "qtd": 1,
+   "fontes": [
+     {"loja": "cp", "busca": "ryzen 5 7600", "deve": ["ryzen 5 7600"], "nao": ["7600x", "x3d", "tray"]},
+     {"loja": "kabum", "busca": "ryzen 5 7600", "deve": ["ryzen 5 7600"], "nao": ["7600x", "x3d", "tray", "kit", "pc gamer", "computador"]},
+     {"loja": "ml", "busca": "ryzen 5 7600 box", "deve": ["7600"], "nao": ["7600x", "x3d", "tray", "kit", "pc gamer", "computador", "placa"]}
+   ]},
+  {"id": "ssd", "nome": "SSD Kingston NV3 1 TB", "emoji": "💾", "fase": "Paraguai · mai/27",
+   "plano": 137.99, "moeda_plano": "USD", "qtd": 1,
+   "fontes": [
+     {"loja": "cp", "busca": "kingston nv3 1tb", "deve": ["nv3", "1tb"], "nao": ["2tb", "500gb"]},
+     {"loja": "kabum", "busca": "ssd kingston nv3 1tb", "deve": ["nv3", "1tb"], "nao": ["2tb", "500gb"]},
+     {"loja": "ml", "busca": "ssd kingston nv3 1tb", "deve": ["nv3", "1tb"], "nao": ["2tb", "500gb"]}
+   ]},
+  {"id": "placamae", "nome": "Gigabyte B650M Gaming Plus WiFi", "emoji": "🔌", "fase": "KaBuM · jul/27",
+   "plano": 1048.99, "moeda_plano": "BRL", "qtd": 1,
+   "fontes": [
+     {"loja": "kabum", "busca": "gigabyte b650m gaming plus wifi", "deve": ["b650m", "gaming plus", "gigabyte"], "nao": ["kit"]},
+     {"loja": "ml", "busca": "gigabyte b650m gaming plus wifi", "deve": ["b650m", "gaming plus"], "nao": ["kit", "ryzen"]},
+     {"loja": "cp", "busca": "gigabyte b650m gaming plus wifi", "deve": ["b650m", "gaming plus"], "nao": []}
+   ]},
+  {"id": "fonte", "nome": "Fonte MSI MAG A750GL (ou a nova A750GN)", "emoji": "⚡", "fase": "KaBuM · jul/27",
+   "plano": 629.99, "moeda_plano": "BRL", "qtd": 1,
+   "fontes": [
+     {"loja": "kabum", "busca": "fonte msi mag a750gl", "deve": ["a750gl|a750gn"], "nao": []},
+     {"loja": "ml", "busca": "fonte msi mag a750gl", "deve": ["a750gl|a750gn"], "nao": []},
+     {"loja": "cp", "busca": "msi a750gl", "deve": ["a750gl|a750gn"], "nao": []}
+   ]},
+  {"id": "gabinete", "nome": "Gabinete Lian Li A3-mATX", "emoji": "📦", "fase": "KaBuM · jul/27",
+   "plano": 699.99, "moeda_plano": "BRL", "qtd": 1,
+   "fontes": [
+     {"loja": "kabum", "busca": "gabinete lian li a3", "deve": ["lian li", "a3"], "nao": ["fan", "ventoinha", "kit"]},
+     {"loja": "ml", "busca": "gabinete lian li a3 matx", "deve": ["lian li", "a3"], "nao": ["fan", "ventoinha", "kit"]},
+     {"loja": "cp", "busca": "lian li a3", "deve": ["lian li", "a3"], "nao": ["fan", "ventoinha"]}
+   ]},
+  {"id": "gpu", "nome": "Placa de vídeo RTX 5070 Ti 16 GB", "emoji": "🟩", "fase": "KaBuM · dez/27",
+   "plano": 7899.99, "moeda_plano": "BRL", "qtd": 1,
+   "fontes": [
+     {"loja": "kabum", "busca": "rtx 5070 ti", "deve": ["5070 ti"], "nao": ["pc gamer", "computador", "notebook"]},
+     {"loja": "ml", "busca": "placa de video rtx 5070 ti 16gb", "deve": ["5070 ti"], "nao": ["pc gamer", "computador", "notebook", "suporte", "cabo"]},
+     {"loja": "cp", "busca": "rtx 5070 ti", "deve": ["5070 ti"], "nao": ["notebook"]}
+   ]}
+]

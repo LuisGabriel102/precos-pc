@@ -1,0 +1,24 @@
+name: Pesquisa diária de preços
+on:
+  schedule:
+    - cron: "0 12 * * *"   # 9h no horário de Brasília
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pesquisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -I precos.py
+      - run: python -I gerar.py
+      - name: Gravar
+        run: |
+          git config user.name "robo-precos"
+          git config user.email "robo-precos@users.noreply.github.com"
+          git add historico.json index.html
+          git diff --cached --quiet || git commit -m "Preços de $(date +%d/%m/%Y)"
+          git push

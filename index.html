@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>💸 Preços do PC</title>
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0e1015; --surface:#14161c; --surface-2:#1b1e26; --line:#2a2e3a;
+  --text-primary:#eef0f5; --text-secondary:#9ea4b3;
+  --s-kabum:#338ced; --s-cp:#e76624; --s-ml:#00a888; --plano:#8a90a0;
+  --good:#0aac23; --critical:#eb6263;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text-primary);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:20px 16px 60px}
+h1{margin:0 0 4px;font-size:26px}
+.sub{color:var(--text-secondary);margin:0 0 18px;font-size:14px}
+.topo{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:16px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.tile small{display:block;color:var(--text-secondary);font-size:13px}
+.tile b{font-size:24px;font-variant-numeric:tabular-nums}
+.tile .delta{font-size:14px;margin-top:2px}
+.up{color:var(--critical)} .down{color:var(--good)}
+.legenda{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:6px 0 14px;font-size:14px;color:var(--text-secondary)}
+.legenda span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:18px;height:3px;border-radius:2px;display:inline-block}
+.sw.plano{background:none;border-top:2px dashed var(--plano);height:0}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;gap:8px;min-width:0}
+.cab{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:center}
+.foto{width:64px;height:64px;border-radius:10px;background:#fff;object-fit:contain;padding:3px}
+.nome{font-weight:700;line-height:1.25}
+.fase{font-size:12.5px;color:var(--text-secondary)}
+.agora{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.agora b{font-size:21px;font-variant-numeric:tabular-nums}
+.badge{font-size:13px;font-weight:700;border-radius:8px;padding:2px 8px;background:var(--surface-2)}
+.lojas{display:grid;gap:3px;font-size:13.5px}
+.loja{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:8px;align-items:center}
+.loja .dot{width:10px;height:10px;border-radius:50%}
+.loja a{color:var(--text-primary);text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.loja a:hover{text-decoration:underline}
+.loja .v{font-variant-numeric:tabular-nums;white-space:nowrap}
+.loja.vazia{color:var(--text-secondary)}
+.plot{position:relative}
+.plot svg{display:block;width:100%;height:auto;touch-action:pan-y}
+.tip{position:absolute;pointer-events:none;background:#0b0c10;border:1px solid var(--line);border-radius:10px;padding:7px 9px;font-size:12.5px;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.5);z-index:2}
+.tip .l{display:flex;align-items:center;gap:6px}
+.tip .k{width:10px;height:3px;border-radius:2px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-top:16px}
+summary{cursor:pointer;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:8px}
+th,td{text-align:left;padding:4px 6px;border-bottom:1px solid var(--line)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.nota{font-size:13px;color:var(--text-secondary);margin-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>💸 Preços do PC</h1>
+  <p class="sub" id="sub"></p>
+  <div class="topo" id="topo"></div>
+  <div class="legenda" id="legenda"></div>
+  <div class="grade" id="grade"></div>
+  <details><summary>📋 Ver tudo em tabela</summary><div id="tabela"></div></details>
+  <p class="nota">Preço do KaBuM = no Pix. Preço do Paraguai = o menor "a partir de" do Compras Paraguai, em dólar (o valor em reais é a conversão do próprio site). O plano em reais das peças do Paraguai usa o dólar a R$ 5,65. Atualiza sozinho todo dia.</p>
+</div>
+<script>
+const PECAS = [{"id": "memoria", "nome": "Memória DDR5 32 GB (1 pente)", "emoji": "🧠", "fase": "Paraguai · mai/27", "plano": 429, "moeda_plano": "USD", "qtd": 2, "fontes": [{"loja": "cp", "busca": "memoria ddr5 32gb", "deve": ["ddr5", "32gb"], "nao": ["notebook", "sodimm", "so-dimm", "kit", "2x16", "2x32", "64gb", "16gb"]}, {"loja": "kabum", "busca": "memoria ddr5 32gb", "deve": ["ddr5", "32gb"], "nao": ["notebook", "sodimm", "so-dimm", "kit", "2x16", "2x32", "64gb", "16gb"]}, {"loja": "ml", "busca": "memoria ddr5 32gb desktop", "deve": ["ddr5", "32"], "nao": ["notebook", "sodimm", "so-dimm", "kit", "2x16", "2x32", "64gb", "16gb"]}]}, {"id": "processador", "nome": "AMD Ryzen 5 7600", "emoji": "⚙️", "fase": "Paraguai · mai/27", "plano": 197, "moeda_plano": "USD", "qtd": 1, "fontes": [{"loja": "cp", "busca": "ryzen 5 7600", "deve": ["ryzen 5 7600"], "nao": ["7600x", "x3d", "tray"]}, {"loja": "kabum", "busca": "ryzen 5 7600", "deve": ["ryzen 5 7600"], "nao": ["7600x", "x3d", "tray", "kit", "pc gamer", "computador"]}, {"loja": "ml", "busca": "ryzen 5 7600 box", "deve": ["7600"], "nao": ["7600x", "x3d", "tray", "kit", "pc gamer", "computador", "placa"]}]}, {"id": "ssd", "nome": "SSD Kingston NV3 1 TB", "emoji": "💾", "fase": "Paraguai · mai/27", "plano": 137.99, "moeda_plano": "USD", "qtd": 1, "fontes": [{"loja": "cp", "busca": "kingston nv3 1tb", "deve": ["nv3", "1tb"], "nao": ["2tb", "500gb"]}, {"loja": "kabum", "busca": "ssd kingston nv3 1tb", "deve": ["nv3", "1tb"], "nao": ["2tb", "500gb"]}, {"loja": "ml", "busca": "ssd kingston nv3 1tb", "deve": ["nv3", "1tb"], "nao": ["2tb", "500gb"]}]}, {"id": "placamae", "nome": "Gigabyte B650M Gaming Plus WiFi", "emoji": "🔌", "fase": "KaBuM · jul/27", "plano": 1048.99, "moeda_plano": "BRL", "qtd": 1, "fontes": [{"loja": "kabum", "busca": "gigabyte b650m gaming plus wifi", "deve": ["b650m", "gaming plus", "gigabyte"], "nao": ["kit"]}, {"loja": "ml", "busca": "gigabyte b650m gaming plus wifi", "deve": ["b650m", "gaming plus"], "nao": ["kit", "ryzen"]}, {"loja": "cp", "busca": "gigabyte b650m gaming plus wifi", "deve": ["b650m", "gaming plus"], "nao": []}]}, {"id": "fonte", "nome": "Fonte MSI MAG A750GL (ou a nova A750GN)", "emoji": "⚡", "fase": "KaBuM · jul/27", "plano": 629.99, "moeda_plano": "BRL", "qtd": 1, "fontes": [{"loja": "kabum", "busca": "fonte msi mag a750gl", "deve": ["a750gl|a750gn"], "nao": []}, {"loja": "ml", "busca": "fonte msi mag a750gl", "deve": ["a750gl|a750gn"], "nao": []}, {"loja": "cp", "busca": "msi a750gl", "deve": ["a750gl|a750gn"], "nao": []}]}, {"id": "gabinete", "nome": "Gabinete Lian Li A3-mATX", "emoji": "📦", "fase": "KaBuM · jul/27", "plano": 699.99, "moeda_plano": "BRL", "qtd": 1, "fontes": [{"loja": "kabum", "busca": "gabinete lian li a3", "deve": ["lian li", "a3"], "nao": ["fan", "ventoinha", "kit"]}, {"loja": "ml", "busca": "gabinete lian li a3 matx", "deve": ["lian li", "a3"], "nao": ["fan", "ventoinha", "kit"]}, {"loja": "cp", "busca": "lian li a3", "deve": ["lian li", "a3"], "nao": ["fan", "ventoinha"]}]}, {"id": "gpu", "nome": "Placa de vídeo RTX 5070 Ti 16 GB", "emoji": "🟩", "fase": "KaBuM · dez/27", "plano": 7899.99, "moeda_plano": "BRL", "qtd": 1, "fontes": [{"loja": "kabum", "busca": "rtx 5070 ti", "deve": ["5070 ti"], "nao": ["pc gamer", "computador", "notebook"]}, {"loja": "ml", "busca": "placa de video rtx 5070 ti 16gb", "deve": ["5070 ti"], "nao": ["pc gamer", "computador", "notebook", "suporte", "cabo"]}, {"loja": "cp", "busca": "rtx 5070 ti", "deve": ["5070 ti"], "nao": ["notebook"]}]}];
+const HIST = [{"data": "2026-12-08", "dolar": 5.7765, "precos": {"memoria": {"cp": {"nome": "Memória FTX DDR5 32GB 5200MHz", "usd": 429.0, "brl": 2466.75, "link": "https://www.comprasparaguai.com.br/memoria-ftx-ddr5-32gb-5200mhz_62171/", "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/memoria_ftx_ddr5_32gb_5200mhz_190088_aaf57983-8550-490a-a80d-eed518b73fb2.webp", "ofertas": 9}, "kabum": {"nome": "Memória RAM Kingston Fury Beast, 32GB 5600MHz DDR5 CL40, DIMM, Preto - KF556C40BB-32", "brl": 4899.99, "cartao": 4899.99, "link": "https://www.kabum.com.br/produto/708328/memoria-ram-kingston-fury-beast-32gb-5600mhz-ddr5-cl40-dimm-preto-kf556c40bb-32", "img": "https://images.kabum.com.br/produtos/fotos/708328/memoria-ram-kingston-fury-beast-32gb-5600mhz-ddr5-cl40-dimm-preto-kf556c40bb-32_1741611807_m.jpg", "vendedor": "KaBuM!", "ofertas": 21}}, "processador": {"cp": {"nome": "Processador AMD Ryzen 5 7600 3.8GHz AM5 38MB", "usd": 191.0, "brl": 1098.25, "link": "https://www.comprasparaguai.com.br/processador-amd-ryzen-5-7600-38ghz-am5-38mb_44841/", "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/processador_amd_ryzen_r5_7600_38ghz_am5_38mb_155475_200x200.jpg", "ofertas": 1}, "kabum": {"nome": "Processador AMD Ryzen 5 7600, 3.8GHz (5.1GHz Turbo), Cache 32MB, Hexa Core, 12 Threads, AM5, Wraith Stealth - 100-100001015BOX", "brl": 1568.69, "cartao": 1568.69, "link": "https://www.kabum.com.br/produto/420277/processador-amd-ryzen-5-7600-3-8ghz-5-1ghz-turbo-cache-32mb-hexa-core-12-threads-am5-wraith-stealth-100-100001015box", "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/420277/medium/Processador-AMD-Ryzen-5-7600-3-8GHz-5-1GHz-Turbo-Cache-32MB-Hexa-Core-12-Threads-AM5-Wraith-Stealth-100-100001015BOX_1795028931.jpg", "vendedor": "REDE MATRIX", "ofertas": 1}}, "ssd": {"cp": {"nome": "SSD M.2 Kingston NV3 1TB", "usd": 135.0, "brl": 776.25, "link": "https://www.comprasparaguai.com.br/ssd-m2-kingston-nv3-1tb_55280/", "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/ssd_m2_kingston_nv3_1tb_178085_200x200.jpg", "ofertas": 2}, "kabum": {"nome": "SSD Kingston NV3, 1TB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 6000 MB/s, Gravação: 4000 MB/s, Azul - SNV3S/1000G", "brl": 1149.99, "cartao": 1352.93, "link": "https://www.kabum.com.br/produto/621162/ssd-kingston-nv3-1-tb-m-2-2280-pcie-4-0-x4-nvme-leitura-6000-mb-s-gravacao-4000-mb-s-azul-snv3s-1000g", "img": "https://images.kabum.com.br/produtos/fotos/621162/ssd-pcie-kingston-nv3-1-tb-m-2-2280-nvme-leitura-6000-mb-s-e-gravacao-4000-mb-s-snv3s-1000g_1726082185_m.jpg", "vendedor": "KaBuM!", "ofertas": 7}}, "placamae": {"kabum": {"nome": "Placa Mãe Gigabyte B650m Gaming Plus Wifi, Chipset B650, Amd Am5, M-atx, Ddr5", "brl": 1340.97, "cartao": 1489.97, "link": "https://www.kabum.com.br/produto/632761/placa-mae-gigabyte-b650m-gaming-plus-wifi-ver-1-0-ddr5-am5-micro-atx", "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/632761/medium/Placa-M-e-Gigabyte-B650m-Gaming-Plus-Wifi-Chipset-B650-Amd-Am5-M-atx-Ddr5_1794836030.jpg", "vendedor": "STI COMPUTADORES", "ofertas": 1}, "cp": null}, "fonte": {"kabum": {"nome": "Fonte Msi Mag A750gn PCie5, 750w, 80 Plus Gold, Atx 3.1, PCie 5.1, Pfc Ativo, Preto", "brl": 648.44, "cartao": 704.83, "link": "https://www.kabum.com.br/produto/1052125/fonte-de-alimentacao-msi-750w-mag-a750gn-pcie5-80-plus-gold-atx-pcie-5-0-306-7zpby19-ce0", "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1052125/medium/Fonte-Msi-Mag-A750gn-PCie5-750w-80-Plus-Gold-Atx-3-1-PCie-5-1-Pfc-Ativo-Preto_1794124115.jpg", "vendedor": "HD Store Oficial", "ofertas": 1}, "cp": null}, "gabinete": {"kabum": {"nome": "Gabinete Gamer Lian Li A3-mATX WDG, Micro-ATX, Painel Frontal em Madeira, Lateral em Mesh, Branco - A3-MATX-WDG BRANCO", "brl": 649.99, "cartao": 722.21, "link": "https://www.kabum.com.br/produto/994358/gabinete-gamer-lian-li-a3-matx-wdg-micro-atx-painel-frontal-em-madeira-lateral-em-mesh-branco-a3-matx-wdg-branco", "img": "https://images.kabum.com.br/produtos/fotos/994358/gabinete-gamer-lian-li-a3-matx-wdg-micro-atx-painel-frontal-em-madeira-lateral-em-mesh-branco-a3-matx-wdg-branco_1768331045_m.jpg", "vendedor": "KaBuM!", "ofertas": 3}, "cp": {"nome": "Gabinete Lian Li A3-MATX", "usd": 86.0, "brl": 494.5, "link": "https://www.comprasparaguai.com.br/gabinete-lian-li-a3-matx_59741/", "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/gabinete_lian_li_a3_matx_186253_b01ee200-0ab9-48bc-81ba-6b9d34f5d5d7.webp", "ofertas": 1}}, "gpu": {"kabum": {"nome": "Placa De Vídeo Gigabyte RTX 5070 Ti Eagle Ice Sff 16gb Gddr7 256 Bits - Gv-n507teagleoc Ice-16gd", "brl": 10561.03, "cartao": 11866.33, "link": "https://www.kabum.com.br/produto/755114/placa-de-video-gigabyte-rtx-5070-ti-eagle-ice-sff-16gb-gddr7-256-bits-gv-n507teagleoc-ice-16gd", "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/755114/medium/Placa-De-V-deo-Gigabyte-RTX-5070-Ti-Eagle-Ice-Sff-16gb-Gddr7-256-Bits-Gv-n507teagleoc-Ice-16gd_1796137712.jpg", "vendedor": "FLER EQUIPAMENTOS E INTERMEDICAO DE NEGOCIOS LTDA", "ofertas": 15}, "cp": {"nome": "Placa de Vídeo Gigabyte GeForce RTX5070TI Eagle OC SFF 16GB GDDR7 PCI-Express", "usd": 1443.0, "brl": 8297.25, "link": "https://www.comprasparaguai.com.br/placa-de-video-gigabyte-geforce-rtx5070ti-eagle-oc-sff-16gb-gddr7-pci-express_60659/", "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/placa_de_video_gigabyte_geforce_rtx5070ti_eagle_oc_sff_16gb_gddr7_pci_express_187594_a7e035b4-f4ef-4f0c-b53e-11c80ef1376f.webp", "ofertas": 10}}}}];
+const LOJAS = [
+  {id:"kabum", nome:"KaBuM", cor:"var(--s-kabum)"},
+  {id:"cp", nome:"Paraguai", cor:"var(--s-cp)"},
+  {id:"ml", nome:"Mercado Livre", cor:"var(--s-ml)"}
+];
+const DOLAR_PLANO = 5.65;
+const fmt = v => "R$ " + v.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+const fmt0 = v => "R$ " + Math.round(v).toLocaleString("pt-BR");
+const usd = v => "US$ " + v.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const dataTxt = d => d.slice(8,10) + "/" + d.slice(5,7) + "/" + d.slice(2,4);
+const planoBRL = p => p.moeda_plano === "USD" ? p.plano * DOLAR_PLANO : p.plano;
+const ultimo = HIST[HIST.length-1];
+const lojasUsadas = LOJAS.filter(l => HIST.some(h => Object.values(h.precos).some(pp => pp && pp[l.id] && pp[l.id].brl)));
+
+function melhor(pr){
+  let m = null;
+  for (const l of LOJAS){ const r = pr && pr[l.id]; if (r && r.brl && (!m || r.brl < m.r.brl)) m = {loja:l, r}; }
+  return m;
+}
+function delta(v, plano){
+  const d = v - plano, pct = d / plano * 100;
+  if (Math.abs(pct) < 0.5) return {cls:"", txt:"➖ igual ao plano"};
+  return d > 0 ? {cls:"up", txt:`📈 +${fmt0(d)} (+${pct.toFixed(0)}%)`} : {cls:"down", txt:`📉 −${fmt0(-d)} (${pct.toFixed(0)}%)`};
+}
+
+document.getElementById("sub").textContent = ultimo
+  ? `Última pesquisa: ${dataTxt(ultimo.data)} · dólar a R$ ${(ultimo.dolar||0).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})} · ${HIST.length} ${HIST.length===1?"dia":"dias"} de histórico`
+  : "Ainda sem pesquisa.";
+
+// topo: total
+(function(){
+  if (!ultimo) return;
+  let hoje = 0, plano = 0, par = 0, parPlano = 0, kab = 0, kabPlano = 0;
+  for (const p of PECAS){
+    const m = melhor(ultimo.precos[p.id]);
+    const v = m ? m.r.brl : planoBRL(p);
+    hoje += v * p.qtd; plano += planoBRL(p) * p.qtd;
+    if (p.moeda_plano === "USD"){ par += v*p.qtd; parPlano += planoBRL(p)*p.qtd; } else { kab += v*p.qtd; kabPlano += planoBRL(p)*p.qtd; }
+  }
+  const t = (rot, v, pl) => { const d = delta(v, pl); return `<div class="tile"><small>${rot}</small><b>${fmt0(v)}</b><div class="delta ${d.cls}">${d.txt}</div><small>plano: ${fmt0(pl)}</small></div>`; };
+  document.getElementById("topo").innerHTML =
+    t("🖥️ PC inteiro hoje (o mais barato de cada peça)", hoje, plano) +
+    t("🇵🇾 Peças do Paraguai", par, parPlano) +
+    t("🛒 Peças do Brasil", kab, kabPlano);
+})();
+
+document.getElementById("legenda").innerHTML = lojasUsadas.map(l => `<span><i class="sw" style="background:${l.cor}"></i>${l.nome}</span>`).join("") +
+  `<span><i class="sw plano"></i>Plano</span>`;
+
+// gráfico
+function grafico(p){
+  const W = 300, H = 120, L = 44, R = 8, T = 8, B = 20;
+  const series = lojasUsadas.map(l => ({l, pts: HIST.map((h,i) => { const r = h.precos[p.id] && h.precos[p.id][l.id]; return r && r.brl ? {i, v:r.brl} : null; }).filter(Boolean)})).filter(s => s.pts.length);
+  const pl = planoBRL(p);
+  const vals = series.flatMap(s => s.pts.map(x => x.v)).concat([pl]);
+  let lo = Math.min(...vals), hi = Math.max(...vals);
+  const pad = (hi - lo) * 0.12 || hi * 0.1; lo = Math.max(0, lo - pad); hi += pad;
+  const n = HIST.length;
+  const x = i => n <= 1 ? L + (W-L-R)/2 : L + i * (W-L-R)/(n-1);
+  const y = v => T + (hi - v) / (hi - lo) * (H-T-B);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Preço de ${esc(p.nome)} ao longo dos dias">`;
+  for (const v of [lo + (hi-lo)*0.15, (lo+hi)/2, hi - (hi-lo)*0.15]){
+    s += `<line x1="${L}" x2="${W-R}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="var(--line)" stroke-width="1"/>`;
+    s += `<text x="${L-4}" y="${(y(v)+4).toFixed(1)}" text-anchor="end" font-size="10" fill="var(--text-secondary)">${v>=1000?(v/1000).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mil":Math.round(v)}</text>`;
+  }
+  s += `<line x1="${L}" x2="${W-R}" y1="${y(pl).toFixed(1)}" y2="${y(pl).toFixed(1)}" stroke="var(--plano)" stroke-width="1.5" stroke-dasharray="5 4"/>`;
+  for (const se of series){
+    if (se.pts.length > 1) s += `<path d="${se.pts.map((q,j) => (j?"L":"M") + x(q.i).toFixed(1) + " " + y(q.v).toFixed(1)).join(" ")}" fill="none" stroke="${se.l.cor}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+    const q = se.pts[se.pts.length-1];
+    s += `<circle cx="${x(q.i).toFixed(1)}" cy="${y(q.v).toFixed(1)}" r="4" fill="${se.l.cor}" stroke="var(--surface)" stroke-width="2"/>`;
+  }
+  s += `<text x="${L}" y="${H-5}" font-size="10" fill="var(--text-secondary)">${dataTxt(HIST[0].data)}</text>`;
+  if (n > 1) s += `<text x="${W-R}" y="${H-5}" font-size="10" text-anchor="end" fill="var(--text-secondary)">${dataTxt(HIST[n-1].data)}</text>`;
+  s += `<line class="cross" x1="0" x2="0" y1="${T}" y2="${H-B}" stroke="var(--text-secondary)" stroke-width="1" visibility="hidden"/>`;
+  s += `<rect x="${L}" y="0" width="${W-L-R}" height="${H}" fill="transparent" class="hit"/></svg><div class="tip" hidden></div>`;
+  return {svg:s, x, W, L, R, n};
+}
+function ligarHover(el, p, g){
+  const svg = el.querySelector("svg"), tip = el.querySelector(".tip"), cross = el.querySelector(".cross");
+  function mostra(ev){
+    const b = svg.getBoundingClientRect(), px = (ev.clientX - b.left) / b.width * g.W;
+    let i = g.n <= 1 ? 0 : Math.round((px - g.L) / ((g.W - g.L - g.R) / (g.n - 1)));
+    i = Math.max(0, Math.min(g.n - 1, i));
+    const h = HIST[i], pr = h.precos[p.id] || {};
+    cross.setAttribute("x1", g.x(i)); cross.setAttribute("x2", g.x(i)); cross.setAttribute("visibility", "visible");
+    tip.innerHTML = `<b>${dataTxt(h.data)}</b>` + lojasUsadas.map(l => { const r = pr[l.id]; return `<div class="l"><i class="k" style="background:${l.cor}"></i>${l.nome}: ${r && r.brl ? fmt(r.brl) + (r.usd ? " (" + usd(r.usd) + ")" : "") : "—"}</div>`; }).join("") +
+      `<div class="l"><i class="k" style="border-top:2px dashed var(--plano);height:0"></i>Plano: ${fmt(planoBRL(p))}</div>`;
+    tip.hidden = false;
+    const xr = g.x(i) / g.W * b.width;
+    tip.style.left = Math.min(Math.max(0, xr - tip.offsetWidth/2), b.width - tip.offsetWidth) + "px";
+    tip.style.top = "-6px"; tip.style.transform = "translateY(-100%)";
+  }
+  svg.addEventListener("pointermove", mostra);
+  svg.addEventListener("pointerdown", mostra);
+  svg.addEventListener("pointerleave", () => { tip.hidden = true; cross.setAttribute("visibility","hidden"); });
+}
+
+// cards
+const grade = document.getElementById("grade");
+for (const p of PECAS){
+  const pr = ultimo ? ultimo.precos[p.id] || {} : {};
+  const m = melhor(pr), pl = planoBRL(p);
+  const img = (m && m.r.img) || (LOJAS.map(l => pr[l.id] && pr[l.id].img).find(Boolean)) || "";
+  const d = m ? delta(m.r.brl, pl) : null;
+  const card = document.createElement("div"); card.className = "card";
+  const plTxt = p.moeda_plano === "USD" ? `${usd(p.plano)} (${fmt0(pl)})` : fmt(pl);
+  card.innerHTML = `<div class="cab">${img ? `<img class="foto" src="${esc(img)}" alt="" loading="lazy">` : `<div class="foto" style="display:grid;place-items:center;font-size:30px;background:var(--surface-2)">${p.emoji}</div>`}
+      <div><div class="nome">${p.emoji} ${esc(p.nome)}${p.qtd>1?` <span class="fase">× ${p.qtd}</span>`:""}</div><div class="fase">${esc(p.fase)} · plano ${plTxt}</div></div></div>
+    <div class="agora"><b>${m ? fmt(m.r.brl) : "—"}</b>${d ? `<span class="badge ${d.cls}">${d.txt}</span>` : ""}</div>
+    <div class="lojas">${LOJAS.filter(l => l.id in pr).map(l => { const r = pr[l.id];
+      if (!r || !r.brl) return `<div class="loja vazia"><i class="dot" style="background:${l.cor}"></i><span>${l.nome}: não achei</span><span></span></div>`;
+      return `<div class="loja"><i class="dot" style="background:${l.cor}"></i><a href="${esc(r.link)}" target="_blank" rel="noopener" title="${esc(r.nome)}">${l.nome} · ${esc(r.nome)}</a><span class="v">${r.usd ? usd(r.usd) : fmt(r.brl)}</span></div>`; }).join("")}</div>
+    <div class="plot"></div>`;
+  grade.appendChild(card);
+  if (HIST.length){ const g = grafico(p), el = card.querySelector(".plot"); el.innerHTML = g.svg; ligarHover(el, p, g); }
+}
+
+// tabela
+document.getElementById("tabela").innerHTML = `<table><thead><tr><th>Data</th><th>Peça</th><th>Loja</th><th class="n">Preço</th><th>Produto</th></tr></thead><tbody>` +
+  HIST.slice().reverse().flatMap(h => PECAS.flatMap(p => LOJAS.map(l => { const r = h.precos[p.id] && h.precos[p.id][l.id]; return r && r.brl ? `<tr><td>${dataTxt(h.data)}</td><td>${p.emoji} ${esc(p.nome)}</td><td>${l.nome}</td><td class="n">${r.usd ? usd(r.usd) + " · " : ""}${fmt(r.brl)}</td><td>${esc(r.nome)}</td></tr>` : ""; }))).join("") + `</tbody></table>`;
+</script>
+</body>
+</html>
