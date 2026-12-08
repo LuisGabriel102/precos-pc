@@ -1,7 +1,7 @@
 [
  {
   "data": "2026-12-08",
-  "dolar": null,
+  "dolar": 5.7755,
   "precos": {
    "memoria": {
     "cp": {
@@ -70,7 +70,14 @@
      "vendedor": "STI COMPUTADORES",
      "ofertas": 1
     },
-    "cp": null
+    "cp": {
+     "nome": "Placa Mãe Asus B650M-AYW Wi-Fi AMD Soquete AM5",
+     "usd": 117.0,
+     "brl": 672.75,
+     "link": "https://www.comprasparaguai.com.br/placa-mae-asus-b650m-ayw-wi-fi-amd-soquete-am5_61463/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/placa_mae_asus_b650m_ayw_wi_fi_amd_soquete_am5_188932_27267953-3525-4688-938d-43efa1b42a97.webp",
+     "ofertas": 5
+    }
    },
    "fonte": {
     "kabum": {

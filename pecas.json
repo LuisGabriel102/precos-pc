@@ -25,7 +25,7 @@
    "fontes": [
      {"loja": "kabum", "busca": "gigabyte b650m gaming plus wifi", "deve": ["b650m", "gaming plus", "gigabyte"], "nao": ["kit"]},
      {"loja": "ml", "busca": "gigabyte b650m gaming plus wifi", "deve": ["b650m", "gaming plus"], "nao": ["kit", "ryzen"]},
-     {"loja": "cp", "busca": "gigabyte b650m gaming plus wifi", "deve": ["b650m", "gaming plus"], "nao": []}
+     {"loja": "cp", "busca": "placa mae b650m", "deve": ["b650m", "wi-fi|wifi"], "nao": ["intel"]}
    ]},
   {"id": "fonte", "nome": "Fonte MSI MAG A750GL (ou a nova A750GN)", "emoji": "⚡", "fase": "KaBuM · jul/27",
    "plano": 629.99, "moeda_plano": "BRL", "qtd": 1,
