@@ -172,6 +172,12 @@ def pesquisar():
             melhor["ofertas"] = len(achados)
             res[p["id"]][loja] = melhor
             time.sleep(1.5)
+    if not cot:  # sem a cotação, usa a conversão do próprio Compras Paraguai
+        for pp in res.values():
+            r = pp.get("cp")
+            if r and r.get("usd") and r.get("brl"):
+                cot = round(r["brl"] / r["usd"], 4)
+                break
     return pecas, cot, res
 
 
