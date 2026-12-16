@@ -1188,5 +1188,175 @@
     }
    }
   }
+ },
+ {
+  "data": "2026-12-16",
+  "dolar": 5.82,
+  "precos": {
+   "memoria": {
+    "cp": {
+     "nome": "Memória FTX DDR5 32GB 5200MHz",
+     "usd": 429.0,
+     "brl": 2496.78,
+     "link": "https://www.comprasparaguai.com.br/memoria-ftx-ddr5-32gb-5200mhz_62171/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/memoria_ftx_ddr5_32gb_5200mhz_190088_aaf57983-8550-490a-a80d-eed518b73fb2.webp",
+     "ofertas": 10
+    },
+    "kabum": {
+     "nome": "Memória Adata Xpg 32gb Ddr5 5600mhz - Ad5u560032g-s",
+     "brl": 4725.0,
+     "cartao": 4725,
+     "link": "https://www.kabum.com.br/produto/689591/memoria-32gb-adata-ad5u560032g-s-5600mhz-ddr5-desktop",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/689591/medium/Mem-ria-Adata-Xpg-32gb-Ddr5-5600mhz-Ad5u560032g-s_1791489510.jpg",
+     "vendedor": "VOX TECH",
+     "ofertas": 22
+    }
+   },
+   "processador": {
+    "cp": {
+     "nome": "Processador AMD Ryzen 5 7600 3.8GHz AM5 38MB",
+     "usd": 191.0,
+     "brl": 1111.62,
+     "link": "https://www.comprasparaguai.com.br/processador-amd-ryzen-5-7600-38ghz-am5-38mb_44841/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/processador_amd_ryzen_r5_7600_38ghz_am5_38mb_155475_200x200.jpg",
+     "ofertas": 1
+    },
+    "kabum": {
+     "nome": "Processador AMD Ryzen 5 7600, 3.8GHz (5.1GHz Turbo), Cache 32MB, Hexa Core, 12 Threads, AM5, Wraith Stealth - 100-100001015BOX",
+     "brl": 1568.69,
+     "cartao": 1568.69,
+     "link": "https://www.kabum.com.br/produto/420277/processador-amd-ryzen-5-7600-3-8ghz-5-1ghz-turbo-cache-32mb-hexa-core-12-threads-am5-wraith-stealth-100-100001015box",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/420277/medium/Processador-AMD-Ryzen-5-7600-3-8GHz-5-1GHz-Turbo-Cache-32MB-Hexa-Core-12-Threads-AM5-Wraith-Stealth-100-100001015BOX_1795028931.jpg",
+     "vendedor": "REDE MATRIX",
+     "ofertas": 1
+    }
+   },
+   "ssd": {
+    "cp": {
+     "nome": "SSD M.2 Kingston NV3 2TB",
+     "usd": 265.5,
+     "brl": 1545.21,
+     "link": "https://www.comprasparaguai.com.br/ssd-m2-kingston-nv3-2tb_55281/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/ssd_m2_kingston_nv3_2tb_178086_200x200.jpg",
+     "ofertas": 1
+    },
+    "kabum": {
+     "nome": "Kingston Nv3 2TB M.2 2280 Nvme SSD | PCie 4.0 Gen 4x4 | Até 6000 Mb/s | Snv3s/2000g",
+     "brl": 2475.0,
+     "cartao": 2475,
+     "link": "https://www.kabum.com.br/produto/1021923/kingston-nv3-2tb-m-2-2280-nvme-ssd-pcie-4-0-gen-4x4-ate-6000-mb-s-snv3s-2000g",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1021923/medium/Kingston-Nv3-2TB-M-2-2280-Nvme-SSD-PCie-4-0-Gen-4x4-At-6000-Mb-s-Snv3s-2000g_1774379323.jpg",
+     "vendedor": "Wolf System Informatica",
+     "ofertas": 4
+    }
+   },
+   "microsd": {
+    "cp": {
+     "nome": "Cartão de Memória Sandisk Ultra Micro SDXC 1TB Classe 10 A1 150MB/s",
+     "usd": 209.0,
+     "brl": 1216.38,
+     "link": "https://www.comprasparaguai.com.br/cartao-de-memoria-sandisk-ultra-micro-sdxc-1tb-classe-10-a1-150mbs_54999/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/cartao_de_memoria_sandisk_ultra_micro_sdxc_1tb_classe_10_a1_150mbs_177590_200x200.jpg",
+     "ofertas": 6
+    },
+    "kabum": {
+     "nome": "Cartão Memória Micro Sdxc Sandisk, 1tb Ultra 120mbs",
+     "brl": 1783.14,
+     "cartao": 1876.99,
+     "link": "https://www.kabum.com.br/produto/512761/cartao-memoria-micro-sdxc-sandisk-1tb-ultra-120mbs",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/512761/medium/Cart-o-Mem-ria-Micro-Sdxc-Sandisk-1tb-Ultra-120mbs_1767620946.jpg",
+     "vendedor": "MANLAI COMERCIO VAREJISTA",
+     "ofertas": 8
+    }
+   },
+   "ssdnote": {
+    "cp": {
+     "nome": "SSD M.2 Western Digital WD Green SN3000 1TB",
+     "usd": 129.0,
+     "brl": 750.78,
+     "link": "https://www.comprasparaguai.com.br/ssd-m2-western-digital-wd-green-sn3000-1tb_64543/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/ssd_m2_western_digital_wd_green_sn3000_1tb_193968_16f25642-d453-49a3-a173-cf6f91561cfb.webp",
+     "ofertas": 18
+    },
+    "kabum": {
+     "nome": "SSD Winmemory, 1TB, M.2 Nvme, Leitura 2460mb/s E Gravação 2150mb/s, Swg001t-n14i",
+     "brl": 1050.06,
+     "cartao": 1050.06,
+     "link": "https://www.kabum.com.br/produto/1087967/ssd-winmemory-1tb-m-2-nvme-leitura-2460mb-s-e-gravacao-2150mb-s-swg001t-n14i",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1087967/medium/SSD-Winmemory-1TB-M-2-Nvme-Leitura-2460mb-s-E-Grava-o-2150mb-s-Swg001t-n14i_1793885024.jpg",
+     "vendedor": "Rei Batuta Info",
+     "ofertas": 56
+    }
+   },
+   "placamae": {
+    "kabum": {
+     "nome": "Placa Mãe Gigabyte B650m Gaming Plus Wifi, Chipset B650, Amd Am5, M-atx, Ddr5",
+     "brl": 1340.06,
+     "cartao": 1488.95,
+     "link": "https://www.kabum.com.br/produto/632761/placa-mae-gigabyte-b650m-gaming-plus-wifi-ver-1-0-ddr5-am5-micro-atx",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/632761/medium/Placa-M-e-Gigabyte-B650m-Gaming-Plus-Wifi-Chipset-B650-Amd-Am5-M-atx-Ddr5_1797232720.jpg",
+     "vendedor": "STI COMPUTADORES",
+     "ofertas": 1
+    },
+    "cp": {
+     "nome": "Placa Mãe Asus B650M-AYW Wi-Fi AMD Soquete AM5",
+     "usd": 117.0,
+     "brl": 680.94,
+     "link": "https://www.comprasparaguai.com.br/placa-mae-asus-b650m-ayw-wi-fi-amd-soquete-am5_61463/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/placa_mae_asus_b650m_ayw_wi_fi_amd_soquete_am5_188932_27267953-3525-4688-938d-43efa1b42a97.webp",
+     "ofertas": 5
+    }
+   },
+   "fonte": {
+    "kabum": {
+     "nome": "Fonte Msi Mag A750gn PCie5, 750w, 80 Plus Gold, Atx 3.1, PCie 5.1, Pfc Ativo, Preto",
+     "brl": 625.81,
+     "cartao": 736.25,
+     "link": "https://www.kabum.com.br/produto/1052125/fonte-de-alimentacao-msi-750w-mag-a750gn-pcie5-80-plus-gold-atx-pcie-5-0-306-7zpby19-ce0",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1052125/medium/Fonte-Msi-Mag-A750gn-PCie5-750w-80-Plus-Gold-Atx-3-1-PCie-5-1-Pfc-Ativo-Preto_1796903612.jpg",
+     "vendedor": "Net Alfa Computadores",
+     "ofertas": 1
+    },
+    "cp": null
+   },
+   "gabinete": {
+    "kabum": {
+     "nome": "Gabinete Gamer Lian Li A3-mATX WDG, Micro-ATX, Painel Frontal em Madeira, Lateral em Mesh, Branco - A3-MATX-WDG BRANCO",
+     "brl": 649.99,
+     "cartao": 722.21,
+     "link": "https://www.kabum.com.br/produto/994358/gabinete-gamer-lian-li-a3-matx-wdg-micro-atx-painel-frontal-em-madeira-lateral-em-mesh-branco-a3-matx-wdg-branco",
+     "img": "https://images.kabum.com.br/produtos/fotos/994358/gabinete-gamer-lian-li-a3-matx-wdg-micro-atx-painel-frontal-em-madeira-lateral-em-mesh-branco-a3-matx-wdg-branco_1768331045_m.jpg",
+     "vendedor": "KaBuM!",
+     "ofertas": 3
+    },
+    "cp": {
+     "nome": "Gabinete Lian Li A3-MATX",
+     "usd": 86.0,
+     "brl": 500.52,
+     "link": "https://www.comprasparaguai.com.br/gabinete-lian-li-a3-matx_59741/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/gabinete_lian_li_a3_matx_186253_b01ee200-0ab9-48bc-81ba-6b9d34f5d5d7.webp",
+     "ofertas": 1
+    }
+   },
+   "gpu": {
+    "kabum": {
+     "nome": "Placa De Vídeo Gigabyte RTX 5070 Ti Eagle Ice Sff 16gb Gddr7 256 Bits - Gv-n507teagleoc Ice-16gd",
+     "brl": 10561.03,
+     "cartao": 11866.33,
+     "link": "https://www.kabum.com.br/produto/755114/placa-de-video-gigabyte-rtx-5070-ti-eagle-ice-sff-16gb-gddr7-256-bits-gv-n507teagleoc-ice-16gd",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/755114/medium/Placa-De-V-deo-Gigabyte-RTX-5070-Ti-Eagle-Ice-Sff-16gb-Gddr7-256-Bits-Gv-n507teagleoc-Ice-16gd_1796137712.jpg",
+     "vendedor": "FLER EQUIPAMENTOS E INTERMEDICAO DE NEGOCIOS LTDA",
+     "ofertas": 14
+    },
+    "cp": {
+     "nome": "Placa de Vídeo Gigabyte GeForce RTX5070TI Eagle OC SFF 16GB GDDR7 PCI-Express",
+     "usd": 1443.0,
+     "brl": 8398.26,
+     "link": "https://www.comprasparaguai.com.br/placa-de-video-gigabyte-geforce-rtx5070ti-eagle-oc-sff-16gb-gddr7-pci-express_60659/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/placa_de_video_gigabyte_geforce_rtx5070ti_eagle_oc_sff_16gb_gddr7_pci_express_187594_a7e035b4-f4ef-4f0c-b53e-11c80ef1376f.webp",
+     "ofertas": 10
+    }
+   }
+  }
  }
 ]
