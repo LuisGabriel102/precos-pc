@@ -1361,7 +1361,7 @@
  },
  {
   "data": "2026-12-17",
-  "dolar": 5.6752,
+  "dolar": 5.6741,
   "precos": {
    "memoria": {
     "cp": {
@@ -1379,27 +1379,39 @@
      "link": "https://www.kabum.com.br/produto/689591/memoria-32gb-adata-ad5u560032g-s-5600mhz-ddr5-desktop",
      "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/689591/medium/Mem-ria-Adata-Xpg-32gb-Ddr5-5600mhz-Ad5u560032g-s_1791489510.jpg",
      "vendedor": "SILICON GROUP",
-     "ofertas": 20
+     "ofertas": 17
     }
    },
    "processador": {
     "cp": {
-     "nome": "Processador AMD Ryzen 5 7600 3.8GHz AM5 38MB",
-     "usd": 191.0,
-     "brl": 1107.8,
-     "link": "https://www.comprasparaguai.com.br/processador-amd-ryzen-5-7600-38ghz-am5-38mb_44841/",
-     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/processador_amd_ryzen_r5_7600_38ghz_am5_38mb_155475_200x200.jpg",
+     "nome": "Processador AMD Ryzen 9 9900X 4.4GHz AM5 76MB",
+     "usd": 430.0,
+     "brl": 2494.0,
+     "link": "https://www.comprasparaguai.com.br/processador-amd-ryzen-9-9900x-44ghz-am5-76mb_55843/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/processador_amd_ryzen_9_9900x_44ghz_am5_76mb_179158_200x200.jpg",
      "ofertas": 1
     },
     "kabum": {
-     "nome": "Processador AMD Ryzen 5 7600, 3.8GHz (5.1GHz Turbo), Cache 32MB, Hexa Core, 12 Threads, AM5, Wraith Stealth - 100-100001015BOX",
-     "brl": 1568.69,
-     "cartao": 1568.69,
-     "link": "https://www.kabum.com.br/produto/420277/processador-amd-ryzen-5-7600-3-8ghz-5-1ghz-turbo-cache-32mb-hexa-core-12-threads-am5-wraith-stealth-100-100001015box",
-     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/420277/medium/Processador-AMD-Ryzen-5-7600-3-8GHz-5-1GHz-Turbo-Cache-32MB-Hexa-Core-12-Threads-AM5-Wraith-Stealth-100-100001015BOX_1795028931.jpg",
-     "vendedor": "REDE MATRIX",
-     "ofertas": 1
+     "nome": "Processador AMD Ryzen 9 9900X, 4.4 GHz (5.6 GHz Max Turbo), Cache 76MB, 12 Núcleos, 24 Threads, AM5, Com Vídeo Integrado - 100-100000662WOF",
+     "brl": 2946.06,
+     "cartao": 3465.95,
+     "link": "https://www.kabum.com.br/produto/609952/processador-amd-ryzen-9-9900x-4-4-ghz-5-6-ghz-max-turbo-cache-76mb-12-nucleos-24-threads-am5-com-video-integrado-100-100000662wof",
+     "img": "https://images.kabum.com.br/produtos/fotos/609952/amd-ryzen-9-9900x-12-core_1723551236_m.jpg",
+     "vendedor": "KaBuM!",
+     "ofertas": 3
     }
+   },
+   "cooler": {
+    "kabum": {
+     "nome": "Cooler Para Processador Redragon X Gamerstorm Ak400 Rf, 120mm, Intel-amd, Preto, R-ak400-bknnmd-ajg",
+     "brl": 207.0,
+     "cartao": 230,
+     "link": "https://www.kabum.com.br/produto/1019468/air-cooler-gamerstorm-x-redragon-ak400-rd-preto-4-heatpipes-fan-120-mm",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1019468/medium/Cooler-Para-Processador-Redragon-X-Gamerstorm-Ak400-Rf-120mm-Intel-amd-Preto-R-ak400-bknnmd-ajg_1797338357.jpg",
+     "vendedor": "SB HOME E TECH LTDA",
+     "ofertas": 2
+    },
+    "cp": null
    },
    "ssd": {
     "cp": {
@@ -1417,7 +1429,7 @@
      "link": "https://www.kabum.com.br/produto/1021923/kingston-nv3-2tb-m-2-2280-nvme-ssd-pcie-4-0-gen-4x4-ate-6000-mb-s-snv3s-2000g",
      "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1021923/medium/Kingston-Nv3-2TB-M-2-2280-Nvme-SSD-PCie-4-0-Gen-4x4-At-6000-Mb-s-Snv3s-2000g_1774379323.jpg",
      "vendedor": "Wolf System Informatica",
-     "ofertas": 4
+     "ofertas": 3
     }
    },
    "placamae": {

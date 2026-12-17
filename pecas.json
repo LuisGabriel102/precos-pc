@@ -66,33 +66,31 @@
  },
  {
   "id": "processador",
-  "nome": "AMD Ryzen 5 7600",
+  "nome": "AMD Ryzen 9 9900X",
   "emoji": "⚙️",
-  "fase": "KaBuM · jul/27",
-  "plano": 1568.69,
+  "fase": "KaBuM · Black Friday nov/27",
+  "plano": 2961.59,
   "moeda_plano": "BRL",
   "qtd": 1,
   "fontes": [
    {
     "loja": "cp",
-    "busca": "ryzen 5 7600",
+    "busca": "ryzen 9 9900x",
     "deve": [
-     "ryzen 5 7600"
+     "9900x"
     ],
     "nao": [
-     "7600x",
      "x3d",
      "tray"
     ]
    },
    {
     "loja": "kabum",
-    "busca": "ryzen 5 7600",
+    "busca": "ryzen 9 9900x",
     "deve": [
-     "ryzen 5 7600"
+     "9900x"
     ],
     "nao": [
-     "7600x",
      "x3d",
      "tray",
      "kit",
@@ -102,12 +100,11 @@
    },
    {
     "loja": "ml",
-    "busca": "ryzen 5 7600 box",
+    "busca": "ryzen 9 9900x box",
     "deve": [
-     "7600"
+     "9900x"
     ],
     "nao": [
-     "7600x",
      "x3d",
      "tray",
      "kit",
@@ -119,10 +116,61 @@
   ]
  },
  {
+  "id": "cooler",
+  "nome": "Cooler de torre para AM5 (ex.: AK400)",
+  "emoji": "❄️",
+  "fase": "KaBuM · Black Friday nov/27",
+  "plano": 207.0,
+  "moeda_plano": "BRL",
+  "qtd": 1,
+  "fontes": [
+   {
+    "loja": "kabum",
+    "busca": "cooler ak400",
+    "deve": [
+     "ak400"
+    ],
+    "nao": [
+     "tray",
+     "kit",
+     "pc gamer",
+     "computador",
+     "fan",
+     "ventoinha"
+    ]
+   },
+   {
+    "loja": "cp",
+    "busca": "ak400",
+    "deve": [
+     "ak400"
+    ],
+    "nao": [
+     "fan"
+    ]
+   },
+   {
+    "loja": "ml",
+    "busca": "cooler ak400",
+    "deve": [
+     "ak400"
+    ],
+    "nao": [
+     "tray",
+     "kit",
+     "pc gamer",
+     "computador",
+     "fan",
+     "ventoinha"
+    ]
+   }
+  ]
+ },
+ {
   "id": "ssd",
   "nome": "SSD Kingston NV3 2 TB",
   "emoji": "💾",
-  "fase": "KaBuM · jul/27",
+  "fase": "KaBuM · Black Friday nov/27",
   "plano": 2475.0,
   "moeda_plano": "BRL",
   "qtd": 1,
@@ -172,7 +220,7 @@
   "id": "placamae",
   "nome": "Gigabyte B650M Gaming Plus WiFi",
   "emoji": "🔌",
-  "fase": "KaBuM · jul/27 (ou Paraguai, se sobrar em abril)",
+  "fase": "KaBuM · Black Friday nov/27 (ou Paraguai, se sobrar em abril)",
   "plano": 1340.05,
   "moeda_plano": "BRL",
   "qtd": 1,
@@ -218,7 +266,7 @@
   "id": "fonte",
   "nome": "Fonte 1.000 W 80 Plus Gold (pronta para uma 5090)",
   "emoji": "⚡",
-  "fase": "KaBuM · jul/27",
+  "fase": "KaBuM · Black Friday nov/27",
   "plano": 924.99,
   "moeda_plano": "BRL",
   "qtd": 1,
@@ -274,7 +322,7 @@
   "id": "gabinete",
   "nome": "Gabinete Lian Li A3-mATX",
   "emoji": "📦",
-  "fase": "KaBuM · jul/27",
+  "fase": "KaBuM · Black Friday nov/27",
   "plano": 649.99,
   "moeda_plano": "BRL",
   "qtd": 1,
@@ -323,7 +371,7 @@
   "id": "gpu",
   "nome": "Placa de vídeo RTX 5070 Ti 16 GB",
   "emoji": "🟩",
-  "fase": "KaBuM · dez/27 (decidir em nov/27)",
+  "fase": "KaBuM · Black Friday nov/27 (escolher antes)",
   "plano": 10561.03,
   "moeda_plano": "BRL",
   "qtd": 1,
