@@ -174,7 +174,7 @@
  },
  {
   "id": "ventoinhas",
-  "nome": "Ventoinha Arctic P12 Pro PST 120 mm",
+  "nome": "Ventoinha Arctic P12 Pro PST 120 mm preta",
   "emoji": "🌀",
   "fase": "KaBuM · Black Friday nov/27",
   "plano": 69.99,
@@ -186,7 +186,8 @@
     "busca": "arctic p12 pro pst",
     "deve": [
      "p12 pro",
-     "pst"
+     "pst",
+     "preto"
     ],
     "nao": [
      "kit",
@@ -210,7 +211,8 @@
     "loja": "ml",
     "busca": "arctic p12 pro pst",
     "deve": [
-     "p12 pro"
+     "p12 pro",
+     "preto|black"
     ],
     "nao": [
      "kit",
