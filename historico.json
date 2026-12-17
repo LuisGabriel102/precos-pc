@@ -1361,16 +1361,16 @@
  },
  {
   "data": "2026-12-17",
-  "dolar": 5.6741,
+  "dolar": 5.6667,
   "precos": {
    "memoria": {
     "cp": {
-     "nome": "Memória FTX DDR5 32GB 5200MHz",
-     "usd": 429.0,
-     "brl": 2488.2,
-     "link": "https://www.comprasparaguai.com.br/memoria-ftx-ddr5-32gb-5200mhz_62171/",
-     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/memoria_ftx_ddr5_32gb_5200mhz_190088_aaf57983-8550-490a-a80d-eed518b73fb2.webp",
-     "ofertas": 10
+     "nome": "Memória Keepdata DDR5 32GB 5600MHz KD56N46/32G",
+     "usd": 449.9,
+     "brl": 2609.42,
+     "link": "https://www.comprasparaguai.com.br/memoria-keepdata-ddr5-32gb-5600mhz-kd56n4632g_59545/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/memoria_keepdata_ddr5_32gb_5600mhz_kd56n4632g_185944_52ee55a5-5a64-4d67-b7e2-304dbfecf7f6.webp",
+     "ofertas": 7
     },
     "kabum": {
      "nome": "Memória Adata Xpg 32gb Ddr5 5600mhz - Ad5u560032g-s",
@@ -1379,7 +1379,7 @@
      "link": "https://www.kabum.com.br/produto/689591/memoria-32gb-adata-ad5u560032g-s-5600mhz-ddr5-desktop",
      "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/689591/medium/Mem-ria-Adata-Xpg-32gb-Ddr5-5600mhz-Ad5u560032g-s_1791489510.jpg",
      "vendedor": "SILICON GROUP",
-     "ofertas": 17
+     "ofertas": 5
     }
    },
    "processador": {
@@ -1403,12 +1403,24 @@
    },
    "cooler": {
     "kabum": {
-     "nome": "Cooler Para Processador Redragon X Gamerstorm Ak400 Rf, 120mm, Intel-amd, Preto, R-ak400-bknnmd-ajg",
-     "brl": 207.0,
-     "cartao": 230,
-     "link": "https://www.kabum.com.br/produto/1019468/air-cooler-gamerstorm-x-redragon-ak400-rd-preto-4-heatpipes-fan-120-mm",
-     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1019468/medium/Cooler-Para-Processador-Redragon-X-Gamerstorm-Ak400-Rf-120mm-Intel-amd-Preto-R-ak400-bknnmd-ajg_1797338357.jpg",
-     "vendedor": "SB HOME E TECH LTDA",
+     "nome": "Air Cooler 120mm Deepcool Ak620 G2, Dual-tower, White - R-ak620g2-whnnmn-gjd",
+     "brl": 445.87,
+     "cartao": 571.63,
+     "link": "https://www.kabum.com.br/produto/1004733/air-cooler-120mm-deepcool-ak620-g2-dual-tower-white-r-ak620g2-whnnmn-gjd",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1004733/medium/Air-Cooler-120mm-Deepcool-Ak620-G2-Dual-tower-White-R-ak620g2-whnnmn-gjd_1797346724.jpg",
+     "vendedor": "BFTECH",
+     "ofertas": 2
+    },
+    "cp": null
+   },
+   "ventoinhas": {
+    "kabum": {
+     "nome": "Cooler Para Gabinete Arctic P12 Pro Pst, 120mm, Pwm, Branco, Acfan00308a",
+     "brl": 69.99,
+     "cartao": 69.99,
+     "link": "https://www.kabum.com.br/produto/1079735/cooler-para-gabinete-arctic-p12-pro-pst-120mm-pwm-branco-acfan00308a",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1079735/medium/Cooler-Para-Gabinete-Arctic-P12-Pro-Pst-120mm-Pwm-Branco-Acfan00308a_1791386677.jpg",
+     "vendedor": "TERABYTE",
      "ofertas": 2
     },
     "cp": null
@@ -1432,23 +1444,42 @@
      "ofertas": 3
     }
    },
+   "ssdpy": {
+    "cp": {
+     "nome": "SSD M.2 Western Digital WD Black SN7100 2TB",
+     "usd": 334.0,
+     "brl": 1937.2,
+     "link": "https://www.comprasparaguai.com.br/ssd-m2-western-digital-wd-black-sn7100-2tb_61287/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/ssd_m2_western_digital_wd_black_sn7100_2tb_188687_d2b95457-fe24-425e-be3a-0dfd0cd4c459.webp",
+     "ofertas": 1
+    },
+    "kabum": {
+     "nome": "SSD WD M.2 2TB Black Sn7100 Nvme - Wds200t4x0e",
+     "brl": 5567.39,
+     "cartao": 5567.39,
+     "link": "https://www.kabum.com.br/produto/1055174/ssd-wd-m-2-2tb-black-sn7100-nvme-wds200t4x0e",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1055174/medium/SSD-WD-M-2-2TB-Black-Sn7100-Nvme-Wds200t4x0e_1783347525.jpg",
+     "vendedor": "TH INFORMATICA",
+     "ofertas": 1
+    }
+   },
    "placamae": {
     "kabum": {
-     "nome": "Placa Mãe Gigabyte B650m Gaming Plus Wifi, Chipset B650, Amd Am5, M-atx, Ddr5",
-     "brl": 1340.05,
-     "cartao": 1488.94,
-     "link": "https://www.kabum.com.br/produto/632761/placa-mae-gigabyte-b650m-gaming-plus-wifi-ver-1-0-ddr5-am5-micro-atx",
-     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/632761/medium/Placa-M-e-Gigabyte-B650m-Gaming-Plus-Wifi-Chipset-B650-Amd-Am5-M-atx-Ddr5_1797232720.jpg",
-     "vendedor": "STI COMPUTADORES",
+     "nome": "Placa Mãe Gigabyte B850m Gaming X Wifi6e Am5 4xDDR5 Amd B850 Matx",
+     "brl": 1339.0,
+     "cartao": 1487.78,
+     "link": "https://www.kabum.com.br/produto/727329/placa-mae-gigabyte-b850m-gaming-x-wifi6e-amd-am5-matx-bluetooth-ddr5-b850m-gaming-x-wf6e",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/727329/medium/Placa-M-e-Gigabyte-B850m-Gaming-X-Wifi6e-Am5-4xDDR5-Amd-B850-Matx_1787000316.jpg",
+     "vendedor": "GIGANTEC",
      "ofertas": 1
     },
     "cp": {
-     "nome": "Placa Mãe Asus B650M-AYW Wi-Fi AMD Soquete AM5",
-     "usd": 117.0,
-     "brl": 678.6,
-     "link": "https://www.comprasparaguai.com.br/placa-mae-asus-b650m-ayw-wi-fi-amd-soquete-am5_61463/",
-     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/placa_mae_asus_b650m_ayw_wi_fi_amd_soquete_am5_188932_27267953-3525-4688-938d-43efa1b42a97.webp",
-     "ofertas": 5
+     "nome": "Placa Mãe Gigabyte B850M Gaming X Wi-Fi 6E AMD Soquete AM5",
+     "usd": 153.0,
+     "brl": 887.4,
+     "link": "https://www.comprasparaguai.com.br/placa-mae-gigabyte-b850m-gaming-x-wi-fi-6e-amd-soquete-am5_60701/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/placa_mae_gigabyte_b850m_gaming_x_wi_fi_6e_amd_soquete_am5_187705_3a1ab606-d0f3-42af-b707-70b719055a04.webp",
+     "ofertas": 1
     }
    },
    "fonte": {
@@ -1516,7 +1547,7 @@
      "link": "https://www.kabum.com.br/produto/776956/placa-de-video-rtx-5080-shadow-3x-oc-16g-msi-nvidia-geforce-16gb-gddr7-256bits-dlss-ray-tracing-912-v531-031",
      "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/776956/medium/Placa-de-V-deo-RTX-5080-SHADOW-3X-OC-16G-MSI-NVIDIA-GeForce-16GB-GDDR7-256bits-DLSS-Ray-Tracing-912-V531-031_1792434219.png",
      "vendedor": "Victory",
-     "ofertas": 16
+     "ofertas": 17
     },
     "cp": {
      "nome": "Placa de Vídeo MSI GeForce RTX5080 Inspire 3X OC 16GB GDDR7 PCI-Express",

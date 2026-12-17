@@ -1,19 +1,20 @@
 [
  {
   "id": "memoria",
-  "nome": "Memória DDR5 32 GB de desktop (1 pente)",
+  "nome": "Memória DDR5 32 GB 5600 de desktop (1 pente)",
   "emoji": "🧠",
   "fase": "Paraguai · mai/27",
-  "plano": 429,
+  "plano": 449.9,
   "moeda_plano": "USD",
   "qtd": 2,
   "fontes": [
    {
     "loja": "cp",
-    "busca": "memoria ddr5 32gb",
+    "busca": "memoria ddr5 32gb 5600",
     "deve": [
      "ddr5",
-     "32gb"
+     "32gb",
+     "5600"
     ],
     "nao": [
      "notebook",
@@ -28,10 +29,11 @@
    },
    {
     "loja": "kabum",
-    "busca": "memoria ddr5 32gb",
+    "busca": "memoria ddr5 32gb 5600",
     "deve": [
      "ddr5",
-     "32gb"
+     "32gb",
+     "5600"
     ],
     "nao": [
      "notebook",
@@ -46,10 +48,11 @@
    },
    {
     "loja": "ml",
-    "busca": "memoria ddr5 32gb desktop",
+    "busca": "memoria ddr5 32gb 5600 desktop",
     "deve": [
      "ddr5",
-     "32"
+     "32",
+     "5600"
     ],
     "nao": [
      "notebook",
@@ -117,51 +120,102 @@
  },
  {
   "id": "cooler",
-  "nome": "Cooler de torre para AM5 (ex.: AK400)",
+  "nome": "Cooler Deepcool AK620 G2 (duas torres)",
   "emoji": "❄️",
   "fase": "KaBuM · Black Friday nov/27",
-  "plano": 207.0,
+  "plano": 445.87,
   "moeda_plano": "BRL",
   "qtd": 1,
   "fontes": [
    {
     "loja": "kabum",
-    "busca": "cooler ak400",
+    "busca": "deepcool ak620 g2",
     "deve": [
-     "ak400"
+     "ak620 g2"
     ],
     "nao": [
      "tray",
      "kit",
      "pc gamer",
      "computador",
+     "digital",
      "fan",
      "ventoinha"
     ]
    },
    {
     "loja": "cp",
-    "busca": "ak400",
+    "busca": "ak620",
     "deve": [
-     "ak400"
+     "ak620"
     ],
     "nao": [
+     "digital",
      "fan"
     ]
    },
    {
     "loja": "ml",
-    "busca": "cooler ak400",
+    "busca": "deepcool ak620 g2",
     "deve": [
-     "ak400"
+     "ak620"
     ],
     "nao": [
      "tray",
      "kit",
      "pc gamer",
      "computador",
+     "digital",
      "fan",
      "ventoinha"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ventoinhas",
+  "nome": "Ventoinha Arctic P12 Pro PST 120 mm",
+  "emoji": "🌀",
+  "fase": "KaBuM · Black Friday nov/27",
+  "plano": 69.99,
+  "moeda_plano": "BRL",
+  "qtd": 6,
+  "fontes": [
+   {
+    "loja": "kabum",
+    "busca": "arctic p12 pro pst",
+    "deve": [
+     "p12 pro",
+     "pst"
+    ],
+    "nao": [
+     "kit",
+     "reverse",
+     "argb"
+    ]
+   },
+   {
+    "loja": "cp",
+    "busca": "arctic p12 pro",
+    "deve": [
+     "p12 pro"
+    ],
+    "nao": [
+     "kit",
+     "reverse",
+     "argb"
+    ]
+   },
+   {
+    "loja": "ml",
+    "busca": "arctic p12 pro pst",
+    "deve": [
+     "p12 pro"
+    ],
+    "nao": [
+     "kit",
+     "reverse",
+     "argb"
     ]
    }
   ]
@@ -217,21 +271,71 @@
   ]
  },
  {
+  "id": "ssdpy",
+  "nome": "SSD WD Black SN7100 2 TB (opção do Paraguai)",
+  "emoji": "💾",
+  "fase": "Paraguai · mai/27 (opção)",
+  "plano": 334.0,
+  "moeda_plano": "USD",
+  "qtd": 1,
+  "fora_do_total": true,
+  "fontes": [
+   {
+    "loja": "cp",
+    "busca": "wd black sn7100 2tb",
+    "deve": [
+     "sn7100",
+     "2tb"
+    ],
+    "nao": [
+     "1tb",
+     "4tb",
+     "500gb"
+    ]
+   },
+   {
+    "loja": "kabum",
+    "busca": "wd black sn7100 2tb",
+    "deve": [
+     "sn7100",
+     "2tb"
+    ],
+    "nao": [
+     "1tb",
+     "4tb",
+     "500gb"
+    ]
+   },
+   {
+    "loja": "ml",
+    "busca": "wd black sn7100 2tb",
+    "deve": [
+     "sn7100",
+     "2tb"
+    ],
+    "nao": [
+     "1tb",
+     "4tb",
+     "500gb"
+    ]
+   }
+  ]
+ },
+ {
   "id": "placamae",
-  "nome": "Gigabyte B650M Gaming Plus WiFi",
+  "nome": "Gigabyte B850M Gaming X WiFi6E",
   "emoji": "🔌",
-  "fase": "KaBuM · Black Friday nov/27 (ou Paraguai, se sobrar em abril)",
-  "plano": 1340.05,
+  "fase": "KaBuM · Black Friday nov/27",
+  "plano": 1339.0,
   "moeda_plano": "BRL",
   "qtd": 1,
   "fontes": [
    {
     "loja": "kabum",
-    "busca": "gigabyte b650m gaming plus wifi",
+    "busca": "gigabyte b850m gaming x wifi6e",
     "deve": [
-     "b650m",
-     "gaming plus",
-     "gigabyte"
+     "b850m",
+     "gaming x"
     ],
     "nao": [
      "kit"
@@ -239,10 +343,10 @@
    },
    {
     "loja": "ml",
-    "busca": "gigabyte b650m gaming plus wifi",
+    "busca": "gigabyte b850m gaming x wifi6e",
     "deve": [
-     "b650m",
-     "gaming plus"
+     "b850m",
+     "gaming x"
     ],
     "nao": [
      "kit",
@@ -251,10 +355,10 @@
    },
    {
     "loja": "cp",
-    "busca": "placa mae b650m",
+    "busca": "b850m gaming x",
     "deve": [
-     "b650m",
-     "wi-fi|wifi"
+     "b850m",
+     "gaming x"
     ],
     "nao": [
      "intel"
