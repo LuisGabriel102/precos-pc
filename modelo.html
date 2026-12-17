@@ -64,7 +64,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   <div class="legenda" id="legenda"></div>
   <div class="grade" id="grade"></div>
   <details><summary>📋 Ver tudo em tabela</summary><div id="tabela"></div></details>
-  <p class="nota">Preço do KaBuM = no Pix. Preço do Paraguai = o menor "a partir de" do Compras Paraguai, em dólar (o valor em reais é a conversão do próprio site). O plano em reais das peças do Paraguai usa o dólar a R$ 5,65. Atualiza sozinho todo dia.</p>
+  <p class="nota">Plano de 17/12/2026: as memórias no Paraguai e o resto na KaBuM. O preço grande de cada peça é o da loja onde ela vai ser comprada; as outras lojas ficam embaixo, para comparar. Preço do KaBuM = no Pix (no cartão, em 10x, sai até uns 12% mais). Preço do Paraguai = o menor "a partir de" do Compras Paraguai, em dólar (o valor em reais é a conversão do próprio site, no dólar comercial). O plano em reais das peças do Paraguai usa o dólar na mão a R$ 6,00 (comercial + IOF + casa de câmbio). As placas 5080 e 5090 são opções e ficam fora do total. Atualiza sozinho todo dia.</p>
 </div>
 <script>
 const PECAS = __PECAS__;
@@ -74,7 +74,7 @@ const LOJAS = [
   {id:"cp", nome:"Paraguai", cor:"var(--s-cp)"},
   {id:"ml", nome:"Mercado Livre", cor:"var(--s-ml)"}
 ];
-const DOLAR_PLANO = 5.65;
+const DOLAR_PLANO = 6.00;
 const fmt = v => "R$ " + v.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
 const fmt0 = v => "R$ " + Math.round(v).toLocaleString("pt-BR");
 const usd = v => "US$ " + v.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -88,6 +88,13 @@ function melhor(pr){
   let m = null;
   for (const l of LOJAS){ const r = pr && pr[l.id]; if (r && r.brl && (!m || r.brl < m.r.brl)) m = {loja:l, r}; }
   return m;
+}
+// a loja do plano: peça em dólar = Paraguai; peça em real = KaBuM ou Mercado Livre. Sem preço lá, usa a mais barata.
+function doPlano(p, pr){
+  const ids = p.moeda_plano === "USD" ? ["cp"] : ["kabum", "ml"];
+  let m = null;
+  for (const l of LOJAS.filter(l => ids.includes(l.id))){ const r = pr && pr[l.id]; if (r && r.brl && (!m || r.brl < m.r.brl)) m = {loja:l, r}; }
+  return m || melhor(pr);
 }
 function delta(v, plano){
   const d = v - plano, pct = d / plano * 100;
@@ -104,14 +111,15 @@ document.getElementById("sub").textContent = ultimo
   if (!ultimo) return;
   let hoje = 0, plano = 0, par = 0, parPlano = 0, kab = 0, kabPlano = 0;
   for (const p of PECAS){
-    const m = melhor(ultimo.precos[p.id]);
+    if (p.fora_do_total) continue;
+    const m = doPlano(p, ultimo.precos[p.id]);
     const v = m ? m.r.brl : planoBRL(p);
     hoje += v * p.qtd; plano += planoBRL(p) * p.qtd;
     if (p.moeda_plano === "USD"){ par += v*p.qtd; parPlano += planoBRL(p)*p.qtd; } else { kab += v*p.qtd; kabPlano += planoBRL(p)*p.qtd; }
   }
   const t = (rot, v, pl) => { const d = delta(v, pl); return `<div class="tile"><small>${rot}</small><b>${fmt0(v)}</b><div class="delta ${d.cls}">${d.txt}</div><small>plano: ${fmt0(pl)}</small></div>`; };
   document.getElementById("topo").innerHTML =
-    t("🖥️ PC inteiro hoje (o mais barato de cada peça)", hoje, plano) +
+    t("🖥️ PC inteiro hoje (cada peça na loja do plano)", hoje, plano) +
     t("🇵🇾 Peças do Paraguai", par, parPlano) +
     t("🛒 Peças do Brasil", kab, kabPlano);
 })();
@@ -171,14 +179,14 @@ function ligarHover(el, p, g){
 const grade = document.getElementById("grade");
 for (const p of PECAS){
   const pr = ultimo ? ultimo.precos[p.id] || {} : {};
-  const m = melhor(pr), pl = planoBRL(p);
+  const m = doPlano(p, pr), pl = planoBRL(p);
   const img = (m && m.r.img) || (LOJAS.map(l => pr[l.id] && pr[l.id].img).find(Boolean)) || "";
   const d = m ? delta(m.r.brl, pl) : null;
   const card = document.createElement("div"); card.className = "card";
   const plTxt = p.moeda_plano === "USD" ? `${usd(p.plano)} (${fmt0(pl)})` : fmt(pl);
   card.innerHTML = `<div class="cab">${img ? `<img class="foto" src="${esc(img)}" alt="" loading="lazy">` : `<div class="foto" style="display:grid;place-items:center;font-size:30px;background:var(--surface-2)">${p.emoji}</div>`}
       <div><div class="nome">${p.emoji} ${esc(p.nome)}${p.qtd>1?` <span class="fase">× ${p.qtd}</span>`:""}</div><div class="fase">${esc(p.fase)} · plano ${plTxt}</div></div></div>
-    <div class="agora"><b>${m ? fmt(m.r.brl) : "—"}</b>${d ? `<span class="badge ${d.cls}">${d.txt}</span>` : ""}</div>
+    <div class="agora"><b>${m ? fmt(m.r.brl) : "—"}</b>${m ? ` <span class="fase">${m.loja.nome}</span>` : ""}${d ? `<span class="badge ${d.cls}">${d.txt}</span>` : ""}</div>
     <div class="lojas">${LOJAS.filter(l => l.id in pr).map(l => { const r = pr[l.id];
       if (!r || !r.brl) return `<div class="loja vazia"><i class="dot" style="background:${l.cor}"></i><span>${l.nome}: não achei</span><span></span></div>`;
       return `<div class="loja"><i class="dot" style="background:${l.cor}"></i><a href="${esc(r.link)}" target="_blank" rel="noopener" title="${esc(r.nome)}">${l.nome} · ${esc(r.nome)}</a><span class="v">${r.usd ? usd(r.usd) : fmt(r.brl)}</span></div>`; }).join("")}</div>

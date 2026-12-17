@@ -1361,7 +1361,7 @@
  },
  {
   "data": "2026-12-17",
-  "dolar": 5.8,
+  "dolar": 5.6752,
   "precos": {
    "memoria": {
     "cp": {
@@ -1379,7 +1379,7 @@
      "link": "https://www.kabum.com.br/produto/689591/memoria-32gb-adata-ad5u560032g-s-5600mhz-ddr5-desktop",
      "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/689591/medium/Mem-ria-Adata-Xpg-32gb-Ddr5-5600mhz-Ad5u560032g-s_1791489510.jpg",
      "vendedor": "SILICON GROUP",
-     "ofertas": 21
+     "ofertas": 20
     }
    },
    "processador": {
@@ -1420,44 +1420,6 @@
      "ofertas": 4
     }
    },
-   "microsd": {
-    "cp": {
-     "nome": "Cartão de Memória Sandisk Ultra Micro SDXC 1TB Classe 10 A1 150MB/s",
-     "usd": 209.0,
-     "brl": 1212.2,
-     "link": "https://www.comprasparaguai.com.br/cartao-de-memoria-sandisk-ultra-micro-sdxc-1tb-classe-10-a1-150mbs_54999/",
-     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/cartao_de_memoria_sandisk_ultra_micro_sdxc_1tb_classe_10_a1_150mbs_177590_200x200.jpg",
-     "ofertas": 6
-    },
-    "kabum": {
-     "nome": "Cartão Memória Micro Sdxc Sandisk, 1tb Ultra 120mbs",
-     "brl": 1783.14,
-     "cartao": 1876.99,
-     "link": "https://www.kabum.com.br/produto/512761/cartao-memoria-micro-sdxc-sandisk-1tb-ultra-120mbs",
-     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/512761/medium/Cart-o-Mem-ria-Micro-Sdxc-Sandisk-1tb-Ultra-120mbs_1767620946.jpg",
-     "vendedor": "MANLAI COMERCIO VAREJISTA",
-     "ofertas": 10
-    }
-   },
-   "ssdnote": {
-    "cp": {
-     "nome": "SSD M.2 Lexar NM610 Pro 1TB",
-     "usd": 114.0,
-     "brl": 661.2,
-     "link": "https://www.comprasparaguai.com.br/ssd-m2-lexar-nm610-pro-1tb_59528/",
-     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/ssd_m2_lexar_nm610_pro_1tb_185912_8b75bf1f-51b6-438d-b8e9-7b472b2f2eee.webp",
-     "ofertas": 19
-    },
-    "kabum": {
-     "nome": "SSD 1TB Kingston Nv2, M.2 2280 PCIe, NVMe, Leitura 3500MB/s, Gravação 2100MB/s - Snv2s/1000g",
-     "brl": 1044.05,
-     "cartao": 1099,
-     "link": "https://www.kabum.com.br/produto/400812/ssd-1tb-kingston-nv2-m-2-2280-pcie-nvme-leitura-3500mb-s-gravacao-2100mb-s-snv2s-1000g",
-     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/400812/medium/SSD-1TB-Kingston-Nv2-M-2-2280-PCIe-NVMe-Leitura-3500MB-s-Grava-o-2100MB-s-Snv2s-1000g_1797429212.jpg",
-     "vendedor": "Hadesinfo",
-     "ofertas": 56
-    }
-   },
    "placamae": {
     "kabum": {
      "nome": "Placa Mãe Gigabyte B650m Gaming Plus Wifi, Chipset B650, Amd Am5, M-atx, Ddr5",
@@ -1479,15 +1441,22 @@
    },
    "fonte": {
     "kabum": {
-     "nome": "Fonte Msi Mag A750gn PCie5, 750w, 80 Plus Gold, Atx 3.1, PCie 5.1, Pfc Ativo, Preto",
-     "brl": 629.99,
-     "cartao": 629.99,
-     "link": "https://www.kabum.com.br/produto/1052125/fonte-de-alimentacao-msi-750w-mag-a750gn-pcie5-80-plus-gold-atx-pcie-5-0-306-7zpby19-ce0",
-     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1052125/medium/Fonte-Msi-Mag-A750gn-PCie5-750w-80-Plus-Gold-Atx-3-1-PCie-5-1-Pfc-Ativo-Preto_1796903612.jpg",
+     "nome": "Fonte Be Quiet Pure Power 13 M, 1000w, 80 Plus Gold, Pfc Ativo, Full Modular, Preto, Bp028br",
+     "brl": 924.99,
+     "cartao": 924.99,
+     "link": "https://www.kabum.com.br/produto/1079813/fonte-be-quiet-pure-power-13-m-1000w-80-plus-gold-pfc-ativo-full-modular-preto-bp028br",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1079813/medium/Fonte-Be-Quiet-Pure-Power-13-M-1000w-80-Plus-Gold-Pfc-Ativo-Full-Modular-Preto-Bp028br_1791386682.jpg",
      "vendedor": "TERABYTE",
-     "ofertas": 1
+     "ofertas": 8
     },
-    "cp": null
+    "cp": {
+     "nome": "Fonte Gigabyte ATX GP-UD1000GM PG5 80 Plus Gold 1000W",
+     "usd": 109.0,
+     "brl": 632.2,
+     "link": "https://www.comprasparaguai.com.br/fonte-gigabyte-atx-gp-ud1000gm-pg5-80-plus-gold-1000w_52920/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/fonte_gigabyte_atx_gp_ud1000gm_pg5_80_plus_gold_1000w_173577_200x200.jpg",
+     "ofertas": 7
+    }
    },
    "gabinete": {
     "kabum": {
@@ -1516,7 +1485,7 @@
      "link": "https://www.kabum.com.br/produto/755114/placa-de-video-gigabyte-rtx-5070-ti-eagle-ice-sff-16gb-gddr7-256-bits-gv-n507teagleoc-ice-16gd",
      "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/755114/medium/Placa-De-V-deo-Gigabyte-RTX-5070-Ti-Eagle-Ice-Sff-16gb-Gddr7-256-Bits-Gv-n507teagleoc-Ice-16gd_1796137712.jpg",
      "vendedor": "FLER EQUIPAMENTOS E INTERMEDICAO DE NEGOCIOS LTDA",
-     "ofertas": 14
+     "ofertas": 15
     },
     "cp": {
      "nome": "Placa de Vídeo Gigabyte GeForce RTX5070TI Eagle OC SFF 16GB GDDR7 PCI-Express",
@@ -1525,6 +1494,36 @@
      "link": "https://www.comprasparaguai.com.br/placa-de-video-gigabyte-geforce-rtx5070ti-eagle-oc-sff-16gb-gddr7-pci-express_60659/",
      "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/placa_de_video_gigabyte_geforce_rtx5070ti_eagle_oc_sff_16gb_gddr7_pci_express_187594_a7e035b4-f4ef-4f0c-b53e-11c80ef1376f.webp",
      "ofertas": 10
+    }
+   },
+   "gpu5080": {
+    "kabum": {
+     "nome": "Placa de Vídeo RTX 5080 SHADOW 3X OC 16G MSI NVIDIA GeForce, 16GB GDDR7, 256bits, DLSS, Ray Tracing - 912-V531-031",
+     "brl": 13449.0,
+     "cartao": 13449,
+     "link": "https://www.kabum.com.br/produto/776956/placa-de-video-rtx-5080-shadow-3x-oc-16g-msi-nvidia-geforce-16gb-gddr7-256bits-dlss-ray-tracing-912-v531-031",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/776956/medium/Placa-de-V-deo-RTX-5080-SHADOW-3X-OC-16G-MSI-NVIDIA-GeForce-16GB-GDDR7-256bits-DLSS-Ray-Tracing-912-V531-031_1792434219.png",
+     "vendedor": "Victory",
+     "ofertas": 16
+    },
+    "cp": {
+     "nome": "Placa de Vídeo MSI GeForce RTX5080 Inspire 3X OC 16GB GDDR7 PCI-Express",
+     "usd": 1850.0,
+     "brl": 10730.0,
+     "link": "https://www.comprasparaguai.com.br/placa-de-video-msi-geforce-rtx5080-inspire-3x-oc-16gb-gddr7-pci-express_60658/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/placa_de_video_msi_geforce_rtx5080_inspire_3x_oc_16gb_gddr7_pci_express_187591_ff19b7ee-8d7f-4ce7-80e8-0b25a6ea29b9.webp",
+     "ofertas": 11
+    }
+   },
+   "gpu5090": {
+    "kabum": null,
+    "cp": {
+     "nome": "Placa de Vídeo Gigabyte GeForce RTX5090 Windforce OC 32GB GDDR7 PCI-Express",
+     "usd": 8490.0,
+     "brl": 49242.0,
+     "link": "https://www.comprasparaguai.com.br/placa-de-video-gigabyte-geforce-rtx5090-windforce-oc-32gb-gddr7-pci-express_64927/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/placa_de_video_gigabyte_geforce_rtx5090_windforce_oc_32gb_gddr7_pci_express_194538_3fc790de-6087-4901-8fca-59cac7939e67.webp",
+     "ofertas": 7
     }
    }
   }

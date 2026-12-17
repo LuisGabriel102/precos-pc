@@ -1,7 +1,7 @@
 [
  {
   "id": "memoria",
-  "nome": "Memória DDR5 32 GB (1 pente)",
+  "nome": "Memória DDR5 32 GB de desktop (1 pente)",
   "emoji": "🧠",
   "fase": "Paraguai · mai/27",
   "plano": 429,
@@ -68,9 +68,9 @@
   "id": "processador",
   "nome": "AMD Ryzen 5 7600",
   "emoji": "⚙️",
-  "fase": "Paraguai · mai/27",
-  "plano": 197,
-  "moeda_plano": "USD",
+  "fase": "KaBuM · jul/27",
+  "plano": 1568.69,
+  "moeda_plano": "BRL",
   "qtd": 1,
   "fontes": [
    {
@@ -122,9 +122,9 @@
   "id": "ssd",
   "nome": "SSD Kingston NV3 2 TB",
   "emoji": "💾",
-  "fase": "Paraguai · mai/27",
-  "plano": 265.5,
-  "moeda_plano": "USD",
+  "fase": "KaBuM · jul/27",
+  "plano": 2475.0,
+  "moeda_plano": "BRL",
   "qtd": 1,
   "fontes": [
    {
@@ -169,120 +169,11 @@
   ]
  },
  {
-  "id": "microsd",
-  "nome": "Cartão microSD 1 TB (Switch)",
-  "emoji": "🎮",
-  "fase": "Paraguai · mai/27",
-  "plano": 213,
-  "moeda_plano": "USD",
-  "qtd": 1,
-  "fontes": [
-   {
-    "loja": "cp",
-    "busca": "micro sd 1tb",
-    "deve": [
-     "1tb",
-     "micro"
-    ],
-    "nao": [
-     "2tb",
-     "pendrive",
-     "pen drive",
-     "ssd",
-     "express"
-    ]
-   },
-   {
-    "loja": "kabum",
-    "busca": "cartao de memoria micro sd 1tb",
-    "deve": [
-     "1tb",
-     "micro"
-    ],
-    "nao": [
-     "2tb",
-     "pendrive",
-     "ssd",
-     "express"
-    ]
-   },
-   {
-    "loja": "ml",
-    "busca": "cartao micro sd 1tb sandisk",
-    "deve": [
-     "1tb"
-    ],
-    "nao": [
-     "2tb",
-     "pendrive",
-     "ssd",
-     "express"
-    ]
-   }
-  ]
- },
- {
-  "id": "ssdnote",
-  "nome": "SSD M.2 1 TB (notebook)",
-  "emoji": "💻",
-  "fase": "Paraguai · mai/27",
-  "plano": 114,
-  "moeda_plano": "USD",
-  "qtd": 1,
-  "fontes": [
-   {
-    "loja": "cp",
-    "busca": "ssd m.2 nvme 1tb",
-    "deve": [
-     "1tb",
-     "m.2"
-    ],
-    "nao": [
-     "2tb",
-     "externo",
-     "portatil",
-     "sata",
-     "mini"
-    ]
-   },
-   {
-    "loja": "kabum",
-    "busca": "ssd m.2 nvme 1tb",
-    "deve": [
-     "1tb"
-    ],
-    "nao": [
-     "2tb",
-     "externo",
-     "portatil",
-     "sata",
-     "mini",
-     "2230"
-    ]
-   },
-   {
-    "loja": "ml",
-    "busca": "ssd m.2 nvme 1tb 2280",
-    "deve": [
-     "1tb"
-    ],
-    "nao": [
-     "2tb",
-     "externo",
-     "portatil",
-     "sata",
-     "mini",
-     "2230"
-    ]
-   }
-  ]
- },
- {
   "id": "placamae",
   "nome": "Gigabyte B650M Gaming Plus WiFi",
   "emoji": "🔌",
-  "fase": "KaBuM · jul/27",
-  "plano": 1048.99,
+  "fase": "KaBuM · jul/27 (ou Paraguai, se sobrar em abril)",
+  "plano": 1340.05,
   "moeda_plano": "BRL",
   "qtd": 1,
   "fontes": [
@@ -325,36 +216,57 @@
  },
  {
   "id": "fonte",
-  "nome": "Fonte MSI MAG A750GL (ou a nova A750GN)",
+  "nome": "Fonte 1.000 W 80 Plus Gold (pronta para uma 5090)",
   "emoji": "⚡",
   "fase": "KaBuM · jul/27",
-  "plano": 629.99,
+  "plano": 924.99,
   "moeda_plano": "BRL",
   "qtd": 1,
   "fontes": [
    {
     "loja": "kabum",
-    "busca": "fonte msi mag a750gl",
+    "busca": "fonte 1000w 80 plus gold",
     "deve": [
-     "a750gl|a750gn"
+     "1000w|1000 w|1000gm|1000g|a1000",
+     "corsair|be quiet|msi|gigabyte|asrock|seasonic|xpg|cooler master|thermaltake|lian li|nzxt|super flower|montech|asus",
+     "gold|platinum|titanium"
     ],
-    "nao": []
+    "nao": [
+     "pc gamer",
+     "kit",
+     "bronze",
+     "cabo"
+    ]
    },
    {
     "loja": "ml",
-    "busca": "fonte msi mag a750gl",
+    "busca": "fonte 1000w 80 plus gold",
     "deve": [
-     "a750gl|a750gn"
+     "1000w|1000 w|1000gm|1000g|a1000",
+     "corsair|be quiet|msi|gigabyte|asrock|seasonic|xpg|cooler master|thermaltake|lian li|nzxt|super flower|montech|asus",
+     "gold|platinum|titanium"
     ],
-    "nao": []
+    "nao": [
+     "pc gamer",
+     "kit",
+     "bronze",
+     "cabo"
+    ]
    },
    {
     "loja": "cp",
-    "busca": "msi a750gl",
+    "busca": "fonte 1000w gold",
     "deve": [
-     "a750gl|a750gn"
+     "1000w|1000 w|1000gm|1000g|a1000",
+     "corsair|be quiet|msi|gigabyte|asrock|seasonic|xpg|cooler master|thermaltake|lian li|nzxt|super flower|montech|asus",
+     "gold|platinum|titanium"
     ],
-    "nao": []
+    "nao": [
+     "pc gamer",
+     "kit",
+     "bronze",
+     "cabo"
+    ]
    }
   ]
  },
@@ -363,7 +275,7 @@
   "nome": "Gabinete Lian Li A3-mATX",
   "emoji": "📦",
   "fase": "KaBuM · jul/27",
-  "plano": 699.99,
+  "plano": 649.99,
   "moeda_plano": "BRL",
   "qtd": 1,
   "fontes": [
@@ -411,8 +323,8 @@
   "id": "gpu",
   "nome": "Placa de vídeo RTX 5070 Ti 16 GB",
   "emoji": "🟩",
-  "fase": "KaBuM · dez/27",
-  "plano": 7899.99,
+  "fase": "KaBuM · dez/27 (decidir em nov/27)",
+  "plano": 10561.03,
   "moeda_plano": "BRL",
   "qtd": 1,
   "fontes": [
@@ -450,6 +362,138 @@
     ],
     "nao": [
      "notebook"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpu5080",
+  "nome": "Placa de vídeo RTX 5080 16 GB (opção)",
+  "emoji": "🟦",
+  "fase": "Opção · decidir em nov/27",
+  "plano": 13449.0,
+  "moeda_plano": "BRL",
+  "qtd": 1,
+  "fora_do_total": true,
+  "fontes": [
+   {
+    "loja": "kabum",
+    "busca": "rtx 5080",
+    "deve": [
+     "5080"
+    ],
+    "nao": [
+     "pc gamer",
+     "computador",
+     "notebook",
+     "laptop",
+     "suporte",
+     "cabo",
+     "razer",
+     "5080 ti",
+     "5080d"
+    ]
+   },
+   {
+    "loja": "ml",
+    "busca": "placa de video rtx 5080",
+    "deve": [
+     "5080"
+    ],
+    "nao": [
+     "pc gamer",
+     "computador",
+     "notebook",
+     "laptop",
+     "suporte",
+     "cabo",
+     "razer",
+     "5080 ti",
+     "5080d"
+    ]
+   },
+   {
+    "loja": "cp",
+    "busca": "rtx 5080",
+    "deve": [
+     "5080"
+    ],
+    "nao": [
+     "pc gamer",
+     "computador",
+     "notebook",
+     "laptop",
+     "suporte",
+     "cabo",
+     "razer",
+     "5080 ti",
+     "5080d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpu5090",
+  "nome": "Placa de vídeo RTX 5090 32 GB (o sonho)",
+  "emoji": "🟥",
+  "fase": "Sonho · fora do plano por enquanto",
+  "plano": 34500.0,
+  "moeda_plano": "BRL",
+  "qtd": 1,
+  "fora_do_total": true,
+  "fontes": [
+   {
+    "loja": "kabum",
+    "busca": "rtx 5090",
+    "deve": [
+     "5090"
+    ],
+    "nao": [
+     "pc gamer",
+     "computador",
+     "notebook",
+     "laptop",
+     "suporte",
+     "cabo",
+     "razer",
+     "5090 ti",
+     "5090d"
+    ]
+   },
+   {
+    "loja": "ml",
+    "busca": "placa de video rtx 5090",
+    "deve": [
+     "5090"
+    ],
+    "nao": [
+     "pc gamer",
+     "computador",
+     "notebook",
+     "laptop",
+     "suporte",
+     "cabo",
+     "razer",
+     "5090 ti",
+     "5090d"
+    ]
+   },
+   {
+    "loja": "cp",
+    "busca": "rtx 5090",
+    "deve": [
+     "5090"
+    ],
+    "nao": [
+     "pc gamer",
+     "computador",
+     "notebook",
+     "laptop",
+     "suporte",
+     "cabo",
+     "razer",
+     "5090 ti",
+     "5090d"
     ]
    }
   ]
