@@ -1570,5 +1570,225 @@
     }
    }
   }
+ },
+ {
+  "data": "2026-12-18",
+  "dolar": 5.6692,
+  "precos": {
+   "memoria": {
+    "cp": {
+     "nome": "Memória Keepdata DDR5 32GB 5600MHz KD56N46/32G",
+     "usd": 449.9,
+     "brl": 2609.42,
+     "link": "https://www.comprasparaguai.com.br/memoria-keepdata-ddr5-32gb-5600mhz-kd56n4632g_59545/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/memoria_keepdata_ddr5_32gb_5600mhz_kd56n4632g_185944_52ee55a5-5a64-4d67-b7e2-304dbfecf7f6.webp",
+     "ofertas": 7
+    },
+    "kabum": {
+     "nome": "Memória Adata Xpg 32gb Ddr5 5600mhz - Ad5u560032g-s",
+     "brl": 4360.73,
+     "cartao": 4845.26,
+     "link": "https://www.kabum.com.br/produto/689591/memoria-32gb-adata-ad5u560032g-s-5600mhz-ddr5-desktop",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/689591/medium/Mem-ria-Adata-Xpg-32gb-Ddr5-5600mhz-Ad5u560032g-s_1791489510.jpg",
+     "vendedor": "SILICON GROUP",
+     "ofertas": 5
+    }
+   },
+   "processador": {
+    "cp": {
+     "nome": "Processador AMD Ryzen 9 9900X 4.4GHz AM5 76MB",
+     "usd": 430.0,
+     "brl": 2494.0,
+     "link": "https://www.comprasparaguai.com.br/processador-amd-ryzen-9-9900x-44ghz-am5-76mb_55843/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/processador_amd_ryzen_9_9900x_44ghz_am5_76mb_179158_200x200.jpg",
+     "ofertas": 1
+    },
+    "kabum": {
+     "nome": "Processador AMD Ryzen 9 9900X, 4.4 GHz (5.6 GHz Max Turbo), Cache 76MB, 12 Núcleos, 24 Threads, AM5, Com Vídeo Integrado - 100-100000662WOF",
+     "brl": 2946.06,
+     "cartao": 3465.95,
+     "link": "https://www.kabum.com.br/produto/609952/processador-amd-ryzen-9-9900x-4-4-ghz-5-6-ghz-max-turbo-cache-76mb-12-nucleos-24-threads-am5-com-video-integrado-100-100000662wof",
+     "img": "https://images.kabum.com.br/produtos/fotos/609952/amd-ryzen-9-9900x-12-core_1723551236_m.jpg",
+     "vendedor": "KaBuM!",
+     "ofertas": 3
+    }
+   },
+   "cooler": {
+    "kabum": {
+     "nome": "Air Cooler 120mm Deepcool Ak620 G2, Dual-tower, White - R-ak620g2-whnnmn-gjd",
+     "brl": 445.87,
+     "cartao": 571.63,
+     "link": "https://www.kabum.com.br/produto/1004733/air-cooler-120mm-deepcool-ak620-g2-dual-tower-white-r-ak620g2-whnnmn-gjd",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1004733/medium/Air-Cooler-120mm-Deepcool-Ak620-G2-Dual-tower-White-R-ak620g2-whnnmn-gjd_1797346724.jpg",
+     "vendedor": "BFTECH",
+     "ofertas": 2
+    },
+    "cp": null
+   },
+   "ventoinhas": {
+    "kabum": {
+     "nome": "Cooler Para Gabinete Arctic P12 Pro Pst, 120mm, Pwm, Preto, Acfan00306a",
+     "brl": 69.99,
+     "cartao": 69.99,
+     "link": "https://www.kabum.com.br/produto/1079743/cooler-para-gabinete-arctic-p12-pro-pst-120mm-pwm-preto-acfan00306a",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1079743/medium/Cooler-Para-Gabinete-Arctic-P12-Pro-Pst-120mm-Pwm-Preto-Acfan00306a_1791386679.jpg",
+     "vendedor": "TERABYTE",
+     "ofertas": 1
+    },
+    "cp": null
+   },
+   "ssd": {
+    "cp": {
+     "nome": "SSD M.2 Kingston NV3 2TB",
+     "usd": 265.5,
+     "brl": 1539.9,
+     "link": "https://www.comprasparaguai.com.br/ssd-m2-kingston-nv3-2tb_55281/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/ssd_m2_kingston_nv3_2tb_178086_200x200.jpg",
+     "ofertas": 1
+    },
+    "kabum": {
+     "nome": "Kingston Nv3 2TB M.2 2280 Nvme SSD | PCie 4.0 Gen 4x4 | Até 6000 Mb/s | Snv3s/2000g",
+     "brl": 2475.0,
+     "cartao": 2475,
+     "link": "https://www.kabum.com.br/produto/1021923/kingston-nv3-2tb-m-2-2280-nvme-ssd-pcie-4-0-gen-4x4-ate-6000-mb-s-snv3s-2000g",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1021923/medium/Kingston-Nv3-2TB-M-2-2280-Nvme-SSD-PCie-4-0-Gen-4x4-At-6000-Mb-s-Snv3s-2000g_1774379323.jpg",
+     "vendedor": "Wolf System Informatica",
+     "ofertas": 3
+    }
+   },
+   "ssdpy": {
+    "cp": {
+     "nome": "SSD M.2 Western Digital WD Black SN7100 2TB",
+     "usd": 334.0,
+     "brl": 1937.2,
+     "link": "https://www.comprasparaguai.com.br/ssd-m2-western-digital-wd-black-sn7100-2tb_61287/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/ssd_m2_western_digital_wd_black_sn7100_2tb_188687_d2b95457-fe24-425e-be3a-0dfd0cd4c459.webp",
+     "ofertas": 1
+    },
+    "kabum": {
+     "nome": "SSD WD M.2 2TB Black Sn7100 Nvme - Wds200t4x0e",
+     "brl": 5567.39,
+     "cartao": 5567.39,
+     "link": "https://www.kabum.com.br/produto/1055174/ssd-wd-m-2-2tb-black-sn7100-nvme-wds200t4x0e",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1055174/medium/SSD-WD-M-2-2TB-Black-Sn7100-Nvme-Wds200t4x0e_1783347525.jpg",
+     "vendedor": "TH INFORMATICA",
+     "ofertas": 1
+    }
+   },
+   "placamae": {
+    "kabum": {
+     "nome": "Placa Mãe Gigabyte B850m Gaming X Wifi6e Am5 4xDDR5 Amd B850 Matx",
+     "brl": 1339.0,
+     "cartao": 1487.78,
+     "link": "https://www.kabum.com.br/produto/727329/placa-mae-gigabyte-b850m-gaming-x-wifi6e-amd-am5-matx-bluetooth-ddr5-b850m-gaming-x-wf6e",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/727329/medium/Placa-M-e-Gigabyte-B850m-Gaming-X-Wifi6e-Am5-4xDDR5-Amd-B850-Matx_1787000316.jpg",
+     "vendedor": "GIGANTEC",
+     "ofertas": 1
+    },
+    "cp": {
+     "nome": "Placa Mãe Gigabyte B850M Gaming X Wi-Fi 6E AMD Soquete AM5",
+     "usd": 153.0,
+     "brl": 887.4,
+     "link": "https://www.comprasparaguai.com.br/placa-mae-gigabyte-b850m-gaming-x-wi-fi-6e-amd-soquete-am5_60701/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/placa_mae_gigabyte_b850m_gaming_x_wi_fi_6e_amd_soquete_am5_187705_3a1ab606-d0f3-42af-b707-70b719055a04.webp",
+     "ofertas": 1
+    }
+   },
+   "fonte": {
+    "kabum": {
+     "nome": "Fonte Be Quiet Pure Power 13 M, 1000w, 80 Plus Gold, Pfc Ativo, Full Modular, Preto, Bp028br",
+     "brl": 924.99,
+     "cartao": 924.99,
+     "link": "https://www.kabum.com.br/produto/1079813/fonte-be-quiet-pure-power-13-m-1000w-80-plus-gold-pfc-ativo-full-modular-preto-bp028br",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1079813/medium/Fonte-Be-Quiet-Pure-Power-13-M-1000w-80-Plus-Gold-Pfc-Ativo-Full-Modular-Preto-Bp028br_1791386682.jpg",
+     "vendedor": "TERABYTE",
+     "ofertas": 8
+    },
+    "cp": {
+     "nome": "Fonte Gigabyte ATX GP-UD1000GM PG5 80 Plus Gold 1000W",
+     "usd": 109.0,
+     "brl": 632.2,
+     "link": "https://www.comprasparaguai.com.br/fonte-gigabyte-atx-gp-ud1000gm-pg5-80-plus-gold-1000w_52920/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/fonte_gigabyte_atx_gp_ud1000gm_pg5_80_plus_gold_1000w_173577_200x200.jpg",
+     "ofertas": 7
+    }
+   },
+   "gabinete": {
+    "kabum": {
+     "nome": "Gabinete Gamer Lian Li A3-mATX WDG, Micro-ATX, Painel Frontal em Madeira, Lateral em Mesh, Branco - A3-MATX-WDG BRANCO",
+     "brl": 649.99,
+     "cartao": 722.21,
+     "link": "https://www.kabum.com.br/produto/994358/gabinete-gamer-lian-li-a3-matx-wdg-micro-atx-painel-frontal-em-madeira-lateral-em-mesh-branco-a3-matx-wdg-branco",
+     "img": "https://images.kabum.com.br/produtos/fotos/994358/gabinete-gamer-lian-li-a3-matx-wdg-micro-atx-painel-frontal-em-madeira-lateral-em-mesh-branco-a3-matx-wdg-branco_1768331045_m.jpg",
+     "vendedor": "KaBuM!",
+     "ofertas": 3
+    },
+    "cp": {
+     "nome": "Gabinete Lian Li A3-MATX",
+     "usd": 86.0,
+     "brl": 498.8,
+     "link": "https://www.comprasparaguai.com.br/gabinete-lian-li-a3-matx_59741/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/gabinete_lian_li_a3_matx_186253_b01ee200-0ab9-48bc-81ba-6b9d34f5d5d7.webp",
+     "ofertas": 1
+    }
+   },
+   "gpu": {
+    "kabum": {
+     "nome": "Placa De Vídeo Gigabyte RTX 5070 Ti Eagle Ice Sff 16gb Gddr7 256 Bits - Gv-n507teagleoc Ice-16gd",
+     "brl": 10561.03,
+     "cartao": 11866.33,
+     "link": "https://www.kabum.com.br/produto/755114/placa-de-video-gigabyte-rtx-5070-ti-eagle-ice-sff-16gb-gddr7-256-bits-gv-n507teagleoc-ice-16gd",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/755114/medium/Placa-De-V-deo-Gigabyte-RTX-5070-Ti-Eagle-Ice-Sff-16gb-Gddr7-256-Bits-Gv-n507teagleoc-Ice-16gd_1796137712.jpg",
+     "vendedor": "FLER EQUIPAMENTOS E INTERMEDICAO DE NEGOCIOS LTDA",
+     "ofertas": 15
+    },
+    "cp": {
+     "nome": "Placa de Vídeo Gigabyte GeForce RTX5070TI Eagle OC SFF 16GB GDDR7 PCI-Express",
+     "usd": 1440.0,
+     "brl": 8352.0,
+     "link": "https://www.comprasparaguai.com.br/placa-de-video-gigabyte-geforce-rtx5070ti-eagle-oc-sff-16gb-gddr7-pci-express_60659/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/placa_de_video_gigabyte_geforce_rtx5070ti_eagle_oc_sff_16gb_gddr7_pci_express_187594_a7e035b4-f4ef-4f0c-b53e-11c80ef1376f.webp",
+     "ofertas": 10
+    }
+   },
+   "gpu5080": {
+    "kabum": {
+     "nome": "Placa de Vídeo RTX 5080 SHADOW 3X OC 16G MSI NVIDIA GeForce, 16GB GDDR7, 256bits, DLSS, Ray Tracing - 912-V531-031",
+     "brl": 13449.0,
+     "cartao": 13449,
+     "link": "https://www.kabum.com.br/produto/776956/placa-de-video-rtx-5080-shadow-3x-oc-16g-msi-nvidia-geforce-16gb-gddr7-256bits-dlss-ray-tracing-912-v531-031",
+     "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/776956/medium/Placa-de-V-deo-RTX-5080-SHADOW-3X-OC-16G-MSI-NVIDIA-GeForce-16GB-GDDR7-256bits-DLSS-Ray-Tracing-912-V531-031_1792434219.png",
+     "vendedor": "Victory",
+     "ofertas": 16
+    },
+    "cp": {
+     "nome": "Placa de Vídeo MSI GeForce RTX5080 Inspire 3X OC 16GB GDDR7 PCI-Express",
+     "usd": 1850.0,
+     "brl": 10730.0,
+     "link": "https://www.comprasparaguai.com.br/placa-de-video-msi-geforce-rtx5080-inspire-3x-oc-16gb-gddr7-pci-express_60658/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/placa_de_video_msi_geforce_rtx5080_inspire_3x_oc_16gb_gddr7_pci_express_187591_ff19b7ee-8d7f-4ce7-80e8-0b25a6ea29b9.webp",
+     "ofertas": 11
+    }
+   },
+   "gpu5070s": {
+    "kabum": null,
+    "cp": null
+   },
+   "gpu5080s": {
+    "kabum": null,
+    "cp": null
+   },
+   "gpu5090": {
+    "kabum": null,
+    "cp": {
+     "nome": "Placa de Vídeo Gigabyte GeForce RTX5090 Windforce OC 32GB GDDR7 PCI-Express",
+     "usd": 8490.0,
+     "brl": 49242.0,
+     "link": "https://www.comprasparaguai.com.br/placa-de-video-gigabyte-geforce-rtx5090-windforce-oc-32gb-gddr7-pci-express_64927/",
+     "img": "https://bucket-prod.us-ord-10.linodeobjects.com/site/media/fotos/modelos/placa_de_video_gigabyte_geforce_rtx5090_windforce_oc_32gb_gddr7_pci_express_194538_3fc790de-6087-4901-8fca-59cac7939e67.webp",
+     "ofertas": 7
+    }
+   }
+  }
  }
 ]

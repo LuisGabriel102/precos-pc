@@ -491,7 +491,9 @@
     "nao": [
      "pc gamer",
      "computador",
-     "notebook"
+     "notebook",
+     "super",
+     "24gb"
     ]
    },
    {
@@ -505,7 +507,9 @@
      "computador",
      "notebook",
      "suporte",
-     "cabo"
+     "cabo",
+     "super",
+     "24gb"
     ]
    },
    {
@@ -515,7 +519,9 @@
      "5070 ti"
     ],
     "nao": [
-     "notebook"
+     "notebook",
+     "super",
+     "24gb"
     ]
    }
   ]
@@ -545,7 +551,9 @@
      "cabo",
      "razer",
      "5080 ti",
-     "5080d"
+     "5080d",
+     "super",
+     "24gb"
     ]
    },
    {
@@ -563,7 +571,9 @@
      "cabo",
      "razer",
      "5080 ti",
-     "5080d"
+     "5080d",
+     "super",
+     "24gb"
     ]
    },
    {
@@ -581,6 +591,140 @@
      "cabo",
      "razer",
      "5080 ti",
+     "5080d",
+     "super",
+     "24gb"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpu5070s",
+  "nome": "Placa de vídeo RTX 5070 Ti Super 24 GB (se sair)",
+  "emoji": "🟢",
+  "fase": "Se sair · o plano dela é o preço da 5070 Ti normal",
+  "plano": 10561.03,
+  "moeda_plano": "BRL",
+  "qtd": 1,
+  "fora_do_total": true,
+  "fontes": [
+   {
+    "loja": "kabum",
+    "busca": "rtx 5070 ti super",
+    "deve": [
+     "5070 ti",
+     "super|24gb"
+    ],
+    "nao": [
+     "pc gamer",
+     "computador",
+     "notebook",
+     "laptop",
+     "suporte",
+     "cabo",
+     "razer",
+     "5070 tid"
+    ]
+   },
+   {
+    "loja": "ml",
+    "busca": "placa de video rtx 5070 ti super 24gb",
+    "deve": [
+     "5070 ti",
+     "super|24gb"
+    ],
+    "nao": [
+     "pc gamer",
+     "computador",
+     "notebook",
+     "laptop",
+     "suporte",
+     "cabo",
+     "razer",
+     "5070 tid"
+    ]
+   },
+   {
+    "loja": "cp",
+    "busca": "rtx 5070 ti super",
+    "deve": [
+     "5070 ti",
+     "super|24gb"
+    ],
+    "nao": [
+     "pc gamer",
+     "computador",
+     "notebook",
+     "laptop",
+     "suporte",
+     "cabo",
+     "razer",
+     "5070 tid"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpu5080s",
+  "nome": "Placa de vídeo RTX 5080 Super / 24 GB (se sair)",
+  "emoji": "🔷",
+  "fase": "Se sair · o plano dela é o preço da 5080 normal",
+  "plano": 13449.0,
+  "moeda_plano": "BRL",
+  "qtd": 1,
+  "fora_do_total": true,
+  "fontes": [
+   {
+    "loja": "kabum",
+    "busca": "rtx 5080 24gb",
+    "deve": [
+     "5080",
+     "super|24gb"
+    ],
+    "nao": [
+     "pc gamer",
+     "computador",
+     "notebook",
+     "laptop",
+     "suporte",
+     "cabo",
+     "razer",
+     "5080d"
+    ]
+   },
+   {
+    "loja": "ml",
+    "busca": "placa de video rtx 5080 super 24gb",
+    "deve": [
+     "5080",
+     "super|24gb"
+    ],
+    "nao": [
+     "pc gamer",
+     "computador",
+     "notebook",
+     "laptop",
+     "suporte",
+     "cabo",
+     "razer",
+     "5080d"
+    ]
+   },
+   {
+    "loja": "cp",
+    "busca": "rtx 5080 super",
+    "deve": [
+     "5080",
+     "super|24gb"
+    ],
+    "nao": [
+     "pc gamer",
+     "computador",
+     "notebook",
+     "laptop",
+     "suporte",
+     "cabo",
+     "razer",
      "5080d"
     ]
    }
